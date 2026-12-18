@@ -248,7 +248,7 @@
     <li><a href="#python-api">Python API</a></li>
     <li><a href="#versions">Plugin versions</a></li>
     <li><a href="#validation">Validation</a></li>
-    <li><a href="#references">References &amp; source files</a></li>
+    <li><a href="#references">References</a></li>
   </ul>
   <div class="guide-project-links">
   <ul>
@@ -717,8 +717,8 @@ E_z^3\\
 <li><p>Close the Lumerical application before installing the file.</p></li>
 <li><p>Locate the <code class="docutils literal notranslate"><span class="pre">bin\plugins\materials</span></code> directory within the Lumerical installation. Copy the compiled Windows <code class="docutils literal notranslate"><span class="pre">.dll</span></code> file into that directory. The original guide gives this destination pattern.</p></li>
 </ol>
-<div class="literal-block-wrapper docutils container" id="id3">
-<div class="code-block-caption"><span class="caption-text">Windows · plugin destination</span><a class="headerlink" href="#id3" title="Link to this code">¶</a></div>
+<div class="literal-block-wrapper docutils container" id="id4">
+<div class="code-block-caption"><span class="caption-text">Windows · plugin destination</span><a class="headerlink" href="#id4" title="Link to this code">¶</a></div>
 <div class="highlight-text notranslate"><div class="highlight"><pre><span></span>?:\???\Lumerical\v###\bin\plugins\materials\File_Name.dll
 </pre></div>
 </div>
@@ -736,26 +736,26 @@ E_z^3\\
 <section id="open-the-material-database">
 <h4>Open the Material Database<a class="headerlink" href="#open-the-material-database" title="Link to this heading">¶</a></h4>
 <p>Start Lumerical FDTD and choose <strong>Materials</strong> from the main toolbar. The database is the central list of material definitions available to the simulation. Creating a new material here lets you reuse the same coefficients across multiple simulation objects.</p>
-<figure class="align-default" id="id4">
+<figure class="align-default" id="id5">
 <img alt="Lumerical FDTD toolbar with the Materials button highlighted." class="setup-figure" src="_images/Assigning_Value_1.jpg" />
 <figcaption>
-<p><span class="caption-text">The Materials button in the FDTD interface.</span><a class="headerlink" href="#id4" title="Link to this image">¶</a></p>
+<p><span class="caption-text">The Materials button in the FDTD interface.</span><a class="headerlink" href="#id5" title="Link to this image">¶</a></p>
 </figcaption>
 </figure>
 </section>
 <section id="add-a-new-material">
 <h4>Add a new material<a class="headerlink" href="#add-a-new-material" title="Link to this heading">¶</a></h4>
 <p>In the Material Database, click <strong>Add</strong>. Choose the plugin type corresponding to the nonlinear response you want to model. The screenshots are from the original documentation and illustrate the menu in the release used at the time.</p>
-<figure class="align-default" id="id5">
+<figure class="align-default" id="id6">
 <img alt="Lumerical Material Database with the Add button highlighted." class="setup-figure" src="_images/Assigning_Value_2.jpg" />
 <figcaption>
-<p><span class="caption-text">The Add command creates a new entry in the material list.</span><a class="headerlink" href="#id5" title="Link to this image">¶</a></p>
+<p><span class="caption-text">The Add command creates a new entry in the material list.</span><a class="headerlink" href="#id6" title="Link to this image">¶</a></p>
 </figcaption>
 </figure>
-<figure class="align-default" id="id6">
+<figure class="align-default" id="id7">
 <img alt="Material type menu with Chi_Three_Full_Tensorial_ISO_V_1_0_0 selected." class="setup-figure" src="_images/Assigning_Value_3.jpg" />
 <figcaption>
-<p><span class="caption-text">The installed isotropic third-order material in the selection menu.</span><a class="headerlink" href="#id6" title="Link to this image">¶</a></p>
+<p><span class="caption-text">The installed isotropic third-order material in the selection menu.</span><a class="headerlink" href="#id7" title="Link to this image">¶</a></p>
 </figcaption>
 </figure>
 <p>Rename the resulting material to a meaningful, unique name before entering coefficients. Keep that name available for the geometry assignment or the Python API.</p>
@@ -763,10 +763,10 @@ E_z^3\\
 <section id="isotropic-third-order-material">
 <span id="isotropic-chi-3-gui"></span><h4>Isotropic third-order material<a class="headerlink" href="#isotropic-third-order-material" title="Link to this heading">¶</a></h4>
 <p>Select the isotropic <span class="math notranslate nohighlight">\(\chi^{(3)}\)</span> material if the nonlinear tensor is represented by a scalar. In the original material dialog, <strong>Anisotropy</strong> is set to <strong>None</strong>, and the two available parameters are <code class="docutils literal notranslate"><span class="pre">Chi1</span></code> and <code class="docutils literal notranslate"><span class="pre">Chi3</span></code>. <code class="docutils literal notranslate"><span class="pre">Chi1</span></code> describes the linear susceptibility, while <code class="docutils literal notranslate"><span class="pre">Chi3</span></code> is the scalar coefficient of the selected nonlinear model.</p>
-<figure class="align-default" id="id7">
+<figure class="align-default" id="id8">
 <img alt="Isotropic plugin material properties showing Chi1 and Chi3." class="setup-figure" src="_images/Assigning_Value_4.jpg" />
 <figcaption>
-<p><span class="caption-text">The original isotropic plugin with two scalar material parameters.</span><a class="headerlink" href="#id7" title="Link to this image">¶</a></p>
+<p><span class="caption-text">The original isotropic plugin with two scalar material parameters.</span><a class="headerlink" href="#id8" title="Link to this image">¶</a></p>
 </figcaption>
 </figure>
 <p>Enter the values using the conventions of the installed plugin and confirm the dialog. When a base material is also used, check the plugin’s linear-susceptibility convention so that the linear response is included consistently.</p>
@@ -774,10 +774,10 @@ E_z^3\\
 <section id="full-tensorial-nonlinear-material">
 <span id="anisotropic"></span><h4>Full-tensorial nonlinear material<a class="headerlink" href="#full-tensorial-nonlinear-material" title="Link to this heading">¶</a></h4>
 <p>Choose the plugin supporting the required nonlinear orders. In the original combined second- and third-order material, select <strong>Diagonal</strong> under Anisotropy and set <strong>Base Material</strong> to <strong>None</strong> for the demonstrated standalone material configuration. The three columns <code class="docutils literal notranslate"><span class="pre">xx</span></code>, <code class="docutils literal notranslate"><span class="pre">yy</span></code> and <code class="docutils literal notranslate"><span class="pre">zz</span></code> in the dialog correspond to the three output polarization components of each vector of coefficients.</p>
-<figure class="align-default" id="id8">
+<figure class="align-default" id="id9">
 <img alt="Combined anisotropic plugin showing Chi1 and d and T coefficient rows in xx, yy and zz columns." class="setup-figure" src="_images/Assigning_Value_5.jpg" />
 <figcaption>
-<p><span class="caption-text">The full-tensorial material properties expose all contracted columns as three-component rows.</span><a class="headerlink" href="#id8" title="Link to this image">¶</a></p>
+<p><span class="caption-text">The full-tensorial material properties expose all contracted columns as three-component rows.</span><a class="headerlink" href="#id9" title="Link to this image">¶</a></p>
 </figcaption>
 </figure>
 <p>Fill in <code class="docutils literal notranslate"><span class="pre">Chi1</span></code> with the linear diagonal susceptibilities. Enter the <span class="math notranslate nohighlight">\(d\)</span>-matrix columns in fields <code class="docutils literal notranslate"><span class="pre">d1</span></code>–<code class="docutils literal notranslate"><span class="pre">d6</span></code> and the <span class="math notranslate nohighlight">\(T\)</span>-matrix columns in <code class="docutils literal notranslate"><span class="pre">T1</span></code>–<code class="docutils literal notranslate"><span class="pre">T10</span></code> when they are exposed by the chosen version. For example, <code class="docutils literal notranslate"><span class="pre">d4</span></code> contains <span class="math notranslate nohighlight">\([d_{14},d_{24},d_{34}]\)</span>, which specifies the contributions of <span class="math notranslate nohighlight">\(2E_yE_z\)</span> to the three polarization components.</p>
@@ -1072,8 +1072,8 @@ E_z^3\\
 </ol>
 </section>
 </section>
-<section id="references-and-source-files">
-<span id="references"></span><h2>References and source files<a class="headerlink" href="#references-and-source-files" title="Link to this heading">¶</a></h2>
+<section id="references">
+<span id="id3"></span><h2>References<a class="headerlink" href="#references" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><p>M. R. Farhadinia and N. Olivier, <a class="reference external" href="https://doi.org/10.1364/OE.603121">Modeling coherent nonlinear microscopy of axially layered anisotropic materials using FDTD</a>, <em>Optics Express</em> <strong>34</strong>(20), 38325–38336 (2026). See the Methods and supplementary materials for the material-specific equations and numerical assumptions.</p></li>
 <li><p><a class="reference external" href="https://doi.org/10.6084/m9.figshare.33920149.v2">Supplementary document (material plugins and simulation parameters)</a> and <a class="reference external" href="https://doi.org/10.6084/m9.figshare.33833638.v1">Lumerical FDTD scripts</a>, Optica Publishing Group, Figshare (2026).</p></li>
@@ -1081,27 +1081,6 @@ E_z^3\\
 <li><p>Ansys Lumerical, <a class="reference external" href="https://optics.synopsys.com/hc/en-us/articles/360034915213-Flexible-Material-Plugin-Framework">Flexible Material Plugin Framework</a> and <a class="reference external" href="https://optics.ansys.com/hc/en-us/articles/360034394734-Advanced-and-custom-optical-material-models-in-FDTD-and-MODE">Advanced and custom optical material models</a>.</p></li>
 <li><p>Ansys Lumerical, <a class="reference external" href="https://optics.ansys.com/hc/en-us/articles/360034394694-Creating-anisotropic-optical-materials-in-FDTD-and-MODE">Creating anisotropic optical materials in FDTD and MODE</a> and <a class="reference external" href="https://optics.synopsys.com/hc/en-us/articles/360041873053-Session-Management-Python-API">Python API session management</a>.</p></li>
 </ul>
-<section id="original-documentation-sources">
-<h3>Original documentation sources<a class="headerlink" href="#original-documentation-sources" title="Link to this heading">¶</a></h3>
-<p>The original Jupyter Book sources remain available for comparison and reproducibility. The snippets above are included directly from the archived assignment notebook without executing or modifying its code.</p>
-<ul class="simple">
-<li><p><a href="_sources/description.ipynb" download>Material description notebook</a></p></li>
-<li><p><a href="_sources/assign-value.ipynb" download>Material assignment notebook</a></p></li>
-<li><p><a href="_sources/nonlinear.md" download>Nonlinear material equations (Markdown)</a></p></li>
-<li><p><a href="_sources/add-dll-file.md" download>Original installation instructions (Markdown)</a></p></li>
-<li><p><a class="reference external" href="https://github.com/FarhadiNia/Nonlinear-Anisotropic-Material-Plugin/tree/main/docs/_extra/_sources">All archived sources and project repository</a></p></li>
-</ul>
-<details class="archived-cell">
-<summary>Archived syntax-test cell from the source notebook</summary>
-<p>The assignment notebook also contains a standalone syntax-test cell, which recorded a Python <code class="docutils literal notranslate"><span class="pre">SyntaxError</span></code> in the old book. It is preserved here for completeness and does not belong to the material setup sequence.</p>
-<div class="literal-block-wrapper docutils container" id="original-code-3">
-<div class="code-block-caption"><span class="caption-text">Python · archived syntax-test cell</span><a class="headerlink" href="#original-code-3" title="Link to this code">¶</a></div>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="mi">1</span><span class="o">==</span><span class="err">!</span><span class="mi">1</span>
-</pre></div>
-</div>
-</div>
-</details>
-</section>
 </section>
 </section>
 
