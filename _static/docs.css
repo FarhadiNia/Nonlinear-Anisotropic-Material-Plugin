@@ -215,7 +215,8 @@ body[data-theme="dark"] {
     z-index: 1;
   }
 
-  .theme-toggle-content .theme-toggle {
+  .theme-toggle-content .theme-toggle,
+  .theme-toggle-content .theme-toggle svg {
     /* The institutional logo strip uses a white background in both themes. */
     color: #41536a;
   }
