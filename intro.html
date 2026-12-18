@@ -1,511 +1,1148 @@
+<!doctype html>
+<html class="no-js" lang="en" data-content_root="./">
+  <head><meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width,initial-scale=1"/>
+    <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="index" title="Index" href="genindex.html" /><link rel="search" title="Search" href="search.html" />
+        <link rel="canonical" href="https://farhadinia.github.io/Nonlinear-Anisotropic-Material-Plugin/intro.html" />
 
-<!DOCTYPE html>
-
-
-<html lang="en" data-content_root="./" >
-
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
-
-    <title>Nonlinear Material Plugin &#8212; Nonlinear Anisotropic Materical</title>
-  
-  
-  
-  <script data-cfasync="false">
-    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
-    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
-  </script>
-  
-  <!-- Loaded before other Sphinx assets -->
-  <link href="_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-
-  
-  <link href="_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
-
-    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=fa44fd50" />
-    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=eba8b062" />
-    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=13237357" />
+    <!-- Generated with Sphinx 7.4.7 and Furo 2024.08.06 -->
+        <title>Nonlinear material plugin</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=d8a2add5" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/furo.css?v=354aac6f" />
     <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css?v=be8a1c11" />
-    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
-    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
-  
-  <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
-<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
-  <script src="_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
-
-    <script src="_static/documentation_options.js?v=9eb32ce0"></script>
-    <script src="_static/doctools.js?v=9a2dae69"></script>
-    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
-    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
-    <script src="_static/copybutton.js?v=f281be69"></script>
-    <script src="_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
-    <script>let toggleHintShow = 'Click to show';</script>
-    <script>let toggleHintHide = 'Click to hide';</script>
-    <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="_static/togglebutton.js?v=4a39c7ea"></script>
-    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="_static/design-tabs.js?v=f930bc37"></script>
-    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
-    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
-    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
-    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
-    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-    <script>DOCUMENTATION_OPTIONS.pagename = 'intro';</script>
-    <link rel="canonical" href="/jupyter-book/intro.html" />
-    <link rel="index" title="Index" href="genindex.html" />
-    <link rel="search" title="Search" href="search.html" />
-    <link rel="next" title="Description of the Material Plugin" href="description.html" />
-  <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <meta name="docsearch:language" content="en"/>
-  </head>
-  
-  
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
-
-  
-  
-  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
-  
-  <div id="pst-scroll-pixel-helper"></div>
-  
-  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
-    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
-
-  
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-primary-sidebar-checkbox"/>
-  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
-  
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-secondary-sidebar-checkbox"/>
-  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
-  
-  <div class="search-button__wrapper">
-    <div class="search-button__overlay"></div>
-    <div class="search-button__search-container">
-<form class="bd-search d-flex align-items-center"
-      action="search.html"
-      method="get">
-  <i class="fa-solid fa-magnifying-glass"></i>
-  <input type="search"
-         class="form-control"
-         name="q"
-         id="search-input"
-         placeholder="Search this book..."
-         aria-label="Search this book..."
-         autocomplete="off"
-         autocorrect="off"
-         autocapitalize="off"
-         spellcheck="false"/>
-  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
-</form></div>
-  </div>
-
-  <div class="pst-async-banner-revealer d-none">
-  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
-</div>
-
-  
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
-    </header>
-  
-
-  <div class="bd-container">
-    <div class="bd-container__inner bd-page-width">
-      
-      
-      
-        
-      
-      <div class="bd-sidebar-primary bd-sidebar">
-        
-
-  
-  <div class="sidebar-header-items sidebar-primary__section">
+    <link rel="stylesheet" type="text/css" href="_static/styles/furo-extensions.css?v=302659d7" />
+    <link rel="stylesheet" type="text/css" href="_static/docs.css?v=13b077f5" />
     
     
-    
-    
-  </div>
-  
-    <div class="sidebar-primary-items__start sidebar-primary__section">
-        <div class="sidebar-primary-item">
 
-  
-    
-  
 
-<a class="navbar-brand logo" href="#">
+<style>
+  body {
+    --color-code-background: #ffffff;
+  --color-code-foreground: black;
+  --color-brand-primary: #24547c;
+  --color-brand-content: #24547c;
+  --color-foreground-primary: #243143;
+  --color-foreground-secondary: #526071;
+  --color-foreground-muted: #626e7c;
+  --color-background-primary: #f8f8f8;
+  --color-background-secondary: #f8f8f8;
+  --color-background-border: #e1e5e9;
+  --color-sidebar-background: #f8f8f8;
+  --color-sidebar-background-border: #f8f8f8;
+  --color-highlight-on-target: transparent;
+  --color-code-background: #ffffff;
+  --color-code-foreground: #263244;
   
+  }
+  @media not print {
+    body[data-theme="dark"] {
+      --color-code-background: #272822;
+  --color-code-foreground: #f8f8f2;
+  --color-brand-primary: #9ac4e8;
+  --color-brand-content: #9ac4e8;
+  --color-foreground-primary: #ebeff4;
+  --color-foreground-secondary: #bbc6d2;
+  --color-foreground-muted: #9daab9;
+  --color-background-primary: #182029;
+  --color-background-secondary: #202a34;
+  --color-background-border: #384653;
+  --color-highlight-on-target: transparent;
+  --color-code-background: #1c2630;
+  --color-code-foreground: #ebeff4;
   
+    }
+    @media (prefers-color-scheme: dark) {
+      body:not([data-theme="light"]) {
+        --color-code-background: #272822;
+  --color-code-foreground: #f8f8f2;
+  --color-brand-primary: #9ac4e8;
+  --color-brand-content: #9ac4e8;
+  --color-foreground-primary: #ebeff4;
+  --color-foreground-secondary: #bbc6d2;
+  --color-foreground-muted: #9daab9;
+  --color-background-primary: #182029;
+  --color-background-secondary: #202a34;
+  --color-background-border: #384653;
+  --color-highlight-on-target: transparent;
+  --color-code-background: #1c2630;
+  --color-code-foreground: #ebeff4;
   
-  
-  
+      }
+    }
+  }
+</style></head>
+  <body>
     
+    <script>
+      document.body.dataset.theme = localStorage.getItem("theme") || "auto";
+    </script>
     
-      
-    
-    
-    <img src="_static/logo.png" class="logo__image only-light" alt="Nonlinear Anisotropic Materical - Home"/>
-    <script>document.write(`<img src="_static/logo.png" class="logo__image only-dark" alt="Nonlinear Anisotropic Materical - Home"/>`);</script>
-  
-  
-</a></div>
-        <div class="sidebar-primary-item">
 
- <script>
- document.write(`
-   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="fa-solid fa-magnifying-glass"></i>
-    <span class="search-button__default-text">Search</span>
-    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
-   </button>
- `);
- </script></div>
-        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
-    <div class="bd-toc-item navbar-nav active">
-        
-        <ul class="nav bd-sidenav bd-sidenav__home-link">
-            <li class="toctree-l1 current active">
-                <a class="reference internal" href="#">
-                    Nonlinear Material Plugin
-                </a>
-            </li>
-        </ul>
-        <ul class="nav bd-sidenav">
-<li class="toctree-l1"><a class="reference internal" href="description.html">Description of the Material Plugin</a></li>
-<li class="toctree-l1"><a class="reference internal" href="nonlinear.html">Nonlinear Properties of Material</a></li>
-<li class="toctree-l1"><a class="reference internal" href="add-dll-file.html">Adding the Material Plugin to Lumerical</a></li>
-<li class="toctree-l1"><a class="reference internal" href="assign-value.html">Assigning the Value of Nonlinear Material</a></li>
-</ul>
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+  <symbol id="svg-toc" viewBox="0 0 24 24">
+    <title>Contents</title>
+    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024">
+      <path d="M408 442h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8zm-8 204c0 4.4 3.6 8 8 8h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56zm504-486H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zm0 632H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM115.4 518.9L271.7 642c5.8 4.6 14.4.5 14.4-6.9V388.9c0-7.4-8.5-11.5-14.4-6.9L115.4 505.1a8.74 8.74 0 0 0 0 13.8z"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+    <title>Menu</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-menu">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+    <title>Expand</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-chevron-right">
+      <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+  </symbol>
+  <symbol id="svg-sun" viewBox="0 0 24 24">
+    <title>Light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="feather-sun">
+      <circle cx="12" cy="12" r="5"></circle>
+      <line x1="12" y1="1" x2="12" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="23"></line>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+      <line x1="1" y1="12" x2="3" y2="12"></line>
+      <line x1="21" y1="12" x2="23" y2="12"></line>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon" viewBox="0 0 24 24">
+    <title>Dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-moon">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" />
+    </svg>
+  </symbol>
+  <symbol id="svg-sun-with-moon" viewBox="0 0 24 24">
+    <title>Auto light/dark, in light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path style="opacity: 50%" d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z"/>
+      <line x1="14.5" y1="3.25" x2="14.5" y2="1.25"/>
+      <line x1="14.5" y1="15.85" x2="14.5" y2="17.85"/>
+      <line x1="10.044" y1="5.094" x2="8.63" y2="3.68"/>
+      <line x1="19" y1="14.05" x2="20.414" y2="15.464"/>
+      <line x1="8.2" y1="9.55" x2="6.2" y2="9.55"/>
+      <line x1="20.8" y1="9.55" x2="22.8" y2="9.55"/>
+      <line x1="10.044" y1="14.006" x2="8.63" y2="15.42"/>
+      <line x1="19" y1="5.05" x2="20.414" y2="3.636"/>
+      <circle cx="14.5" cy="9.55" r="3.6"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon-with-sun" viewBox="0 0 24 24">
+    <title>Auto light/dark, in dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"/>
+      <line style="opacity: 50%" x1="18" y1="3.705" x2="18" y2="2.5"/>
+      <line style="opacity: 50%" x1="18" y1="11.295" x2="18" y2="12.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="4.816" x2="14.464" y2="3.964"/>
+      <line style="opacity: 50%" x1="20.711" y1="10.212" x2="21.563" y2="11.063"/>
+      <line style="opacity: 50%" x1="14.205" y1="7.5" x2="13.001" y2="7.5"/>
+      <line style="opacity: 50%" x1="21.795" y1="7.5" x2="23" y2="7.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="10.184" x2="14.464" y2="11.036"/>
+      <line style="opacity: 50%" x1="20.711" y1="4.789" x2="21.563" y2="3.937"/>
+      <circle style="opacity: 50%" cx="18" cy="7.5" r="2.169"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-pencil" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-pencil-code">
+      <path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4" />
+      <path d="M13.5 6.5l4 4" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+  <symbol id="svg-eye" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-eye-code">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+      <path
+        d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+</svg>
 
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation">
+<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc">
+<label class="overlay sidebar-overlay" for="__navigation">
+  <div class="visually-hidden">Hide navigation sidebar</div>
+</label>
+<label class="overlay toc-overlay" for="__toc">
+  <div class="visually-hidden">Hide table of contents sidebar</div>
+</label>
+
+<a class="skip-to-content muted-link" href="#furo-main-content">Skip to content</a>
+
+
+
+<div class="page">
+  <header class="mobile-header">
+    <div class="header-left">
+      <label class="nav-overlay-icon" for="__navigation">
+        <div class="visually-hidden">Toggle site navigation sidebar</div>
+        <i class="icon"><svg><use href="#svg-menu"></use></svg></i>
+      </label>
     </div>
+    <div class="header-center">
+      <a href="#"><div class="brand">Nonlinear material plugin</div></a>
+    </div>
+    <div class="header-right">
+      <div class="theme-toggle-container theme-toggle-header">
+        <button class="theme-toggle">
+          <div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+          <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+          <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+          <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+          <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+        </button>
+      </div>
+      <label class="toc-overlay-icon toc-header-icon no-toc" for="__toc">
+        <div class="visually-hidden">Toggle table of contents sidebar</div>
+        <i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+      </label>
+    </div>
+  </header>
+  <aside class="sidebar-drawer">
+    <div class="sidebar-container">
+      
+      <div class="sidebar-sticky"><a class="sidebar-brand" href="#">
+  
+  
+  <span class="sidebar-brand-text">Nonlinear material plugin</span>
+  
+</a><div class="sidebar-scroll">
+<nav class="guide-navigation sidebar-tree" aria-label="Guide sections">
+  <ul>
+    <li><a href="#overview">Overview</a></li>
+    <li><a href="#description-of-the-material-plugin">Material plugin model</a></li>
+    <li><a href="#field-update">Field update</a></li>
+    <li><a href="#algorithm-lumerical-plugin-algorithm-for-calculateex-function">Algorithm</a></li>
+    <li><a href="#model-limitations">Model limitations</a></li>
+    <li><a href="#nonlinear-properties-of-material">Nonlinear properties</a></li>
+    <li><a href="#full-tensorial-chi-1">Linear susceptibility</a></li>
+    <li><a href="#full-tensorial-chi-2">Second-order susceptibility</a></li>
+    <li><a href="#full-tensorial-chi-3">Third-order susceptibility</a></li>
+    <li><a href="#different-materials">Material examples</a></li>
+    <li><a href="#install-plugin">Plugin installation</a></li>
+    <li><a href="#handy-method">Material database (GUI)</a></li>
+    <li><a href="#python-api">Python API</a></li>
+    <li><a href="#versions">Plugin versions</a></li>
+    <li><a href="#validation">Validation</a></li>
+    <li><a href="#references">References &amp; source files</a></li>
+  </ul>
+  <div class="guide-project-links">
+  <ul>
+    <li><a href="https://github.com/FarhadiNia/Nonlinear-Anisotropic-Material-Plugin">GitHub repository ↗</a></li>
+    <li><a href="https://farhadinia.github.io/">Author's website ↗</a></li>
+    <li><a href="https://nolab.github.io/Webpage/">NOLab research group ↗</a></li>
+    <li><a href="https://doi.org/10.1364/OE.603121">Research article ↗</a></li>
+  </ul>
+  </div>
 </nav></div>
-    </div>
-  
-  
-  <div class="sidebar-primary-items__end sidebar-primary__section">
-  </div>
-  
-  <div id="rtd-footer-container"></div>
-
-
       </div>
       
-      <main id="main-content" class="bd-main" role="main">
-        
-        
-
-<div class="sbt-scroll-pixel-helper"></div>
-
-          <div class="bd-content">
-            <div class="bd-article-container">
-              
-              <div class="bd-header-article d-print-none">
-<div class="header-article-items header-article__inner">
-  
-    <div class="header-article-items__start">
-      
-        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
-  <span class="fa-solid fa-bars"></span>
-</button></div>
-      
     </div>
-  
-  
-    <div class="header-article-items__end">
-      
-        <div class="header-article-item">
-
-<div class="article-header-buttons">
-
-
-
-
-
-<div class="dropdown dropdown-source-buttons">
-  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
-    <i class="fab fa-github"></i>
-  </button>
-  <ul class="dropdown-menu">
-      
-      
-      
-      <li><a href="https://github.com/FarhadiNia/FarhadiNia.github.io/tree/master/jupyter-book" target="_blank"
-   class="btn btn-sm btn-source-repository-button dropdown-item"
-   title="Source repository"
-   data-bs-placement="left" data-bs-toggle="tooltip"
->
-  
-
-<span class="btn__icon-container">
-  <i class="fab fa-github"></i>
-  </span>
-<span class="btn__text-container">Repository</span>
-</a>
-</li>
-      
-      
-      
-      
-      <li><a href="https://github.com/FarhadiNia/FarhadiNia.github.io/tree/master/jupyter-book/issues/new?title=Issue%20on%20page%20%2Fintro.html&body=Your%20issue%20content%20here." target="_blank"
-   class="btn btn-sm btn-source-issues-button dropdown-item"
-   title="Open an issue"
-   data-bs-placement="left" data-bs-toggle="tooltip"
->
-  
-
-<span class="btn__icon-container">
-  <i class="fas fa-lightbulb"></i>
-  </span>
-<span class="btn__text-container">Open issue</span>
-</a>
-</li>
-      
-  </ul>
-</div>
-
-
-
-
-
-
-<div class="dropdown dropdown-download-buttons">
-  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
-    <i class="fas fa-download"></i>
-  </button>
-  <ul class="dropdown-menu">
-      
-      
-      
-      <li><a href="_sources/intro.md" target="_blank"
-   class="btn btn-sm btn-download-source-button dropdown-item"
-   title="Download source file"
-   data-bs-placement="left" data-bs-toggle="tooltip"
->
-  
-
-<span class="btn__icon-container">
-  <i class="fas fa-file"></i>
-  </span>
-<span class="btn__text-container">.md</span>
-</a>
-</li>
-      
-      
-      
-      
-      <li>
-<button onclick="window.print()"
-  class="btn btn-sm btn-download-pdf-button dropdown-item"
-  title="Print to PDF"
-  data-bs-placement="left" data-bs-toggle="tooltip"
->
-  
-
-<span class="btn__icon-container">
-  <i class="fas fa-file-pdf"></i>
-  </span>
-<span class="btn__text-container">.pdf</span>
-</button>
-</li>
-      
-  </ul>
-</div>
-
-
-
-
-<button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button"
-  title="Fullscreen mode"
-  data-bs-placement="bottom" data-bs-toggle="tooltip"
->
-  
-
-<span class="btn__icon-container">
-  <i class="fas fa-expand"></i>
-  </span>
-
-</button>
-
-
-
-<script>
-document.write(`
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
-  </button>
-`);
-</script>
-
-
-<script>
-document.write(`
-  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
-  </button>
-`);
-</script>
-
-</div></div>
-      
-    </div>
-  
-</div>
-</div>
-              
-              
-
-<div id="jb-print-docs-body" class="onlyprint">
-    <h1>Nonlinear Material Plugin</h1>
-    <!-- Table of contents -->
-    <div id="print-main-content">
-        <div id="jb-print-toc">
-            
+  </aside>
+  <div class="main">
+    <div class="content">
+      <div class="article-container">
+        <a href="#" class="back-to-top muted-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+          </svg>
+          <span>Back to top</span>
+        </a>
+        <div class="content-icon-container">
+          <div class="theme-toggle-container theme-toggle-content">
+            <button class="theme-toggle">
+              <div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+              <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+              <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+              <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+              <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+            </button>
+          </div>
+          <label class="toc-overlay-icon toc-content-icon no-toc" for="__toc">
+            <div class="visually-hidden">Toggle table of contents sidebar</div>
+            <i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+          </label>
         </div>
-    </div>
+        <article role="main" id="furo-main-content">
+          <div id="overview" class="affiliations" role="group" aria-label="Research institutions">
+  <a href="https://www.polytechnique.edu/" title="École Polytechnique">
+    <img src="_static/affiliations/ecole-polytechnique.png" width="218" height="65" alt="École Polytechnique">
+  </a>
+  <a href="https://www.ip-paris.fr/en" title="Institut Polytechnique de Paris">
+    <img src="_static/affiliations/ip-paris.png" width="197" height="76" alt="Institut Polytechnique de Paris">
+  </a>
+  <a href="https://portail.polytechnique.edu/lob/en" title="Laboratory for Optics and Biosciences">
+    <img src="_static/affiliations/lob.webp" width="158" height="76" alt="Laboratoire d’optique et biosciences">
+  </a>
 </div>
-
-              
-                
-<div id="searchbox"></div>
-                <article class="bd-article">
-                  
-  <div style="display: block; margin: auto;">
-    <a href="https://www.ip-paris.fr/">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/d/d2/Institut_polytechnique_de_Paris_logo.svg" width="188"/>     </a>
-    <a href="https://www.polytechnique.edu/">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/0/06/%C3%89cole_polytechnique_signature.svg" width="222"/>
-    </a>
-    <a href="https://lob.ip-paris.fr/">    
-    <img src="https://pbs.twimg.com/profile_images/1055832628136472576/-r9CzzdK_400x400.jpg" width="188"/>
-    </a>        
+<section class="tex2jax_ignore mathjax_ignore" id="nonlinear-anisotropic-material-plugin">
+<h1>Nonlinear anisotropic material plugin<a class="headerlink" href="#nonlinear-anisotropic-material-plugin" title="Link to this heading">¶</a></h1>
+<div class="introduction docutils container">
+<p>A guide to modeling anisotropic second- and third-order optical nonlinearities in Ansys Lumerical FDTD. Learn how the tensorial material response is calculated, how to install the plugin, and how to define a material through the graphical interface or the Python API.</p>
 </div>
-<section class="tex2jax_ignore mathjax_ignore" id="nonlinear-material-plugin">
-<h1>Nonlinear Material Plugin<a class="headerlink" href="#nonlinear-material-plugin" title="Link to this heading">#</a></h1>
-<p>The purpose of this small book is to assist you in adding the material plugin with anisotropic nonlinear properties to <a class="reference external" href="https://www.lumerical.com/">Lumerical</a>.</p>
-<p>This document is part of the “FDTD Modeling of Coherent Multiphoton Microscopy” project at the Laboratory for Optics and Biosciences at École Polytechnique (Institut Polytechnique de Paris).</p>
-<p>For a more in-depth exploration of multiphoton microscopy, please check out <a class="reference external" href="https://nolab.github.io/Webpage/">NOLab</a>.</p>
-<p>Supervisor: <a class="reference external" href="https://nolab.github.io/Webpage/">Dr. Nicolas Olivier</a></p>
-<p>Student: <a class="reference external" href="https://farhadinia.github.io/">Mohammad Reza Farhadinia</a></p>
-<p>Check out the content pages bundled with this small book to see more.</p>
-<div class="toctree-wrapper compound">
-<ul>
-<li class="toctree-l1"><a class="reference internal" href="description.html">Description of the Material Plugin</a></li>
-<li class="toctree-l1"><a class="reference internal" href="nonlinear.html">Nonlinear Properties of Material</a></li>
-<li class="toctree-l1"><a class="reference internal" href="add-dll-file.html">Adding the Material Plugin to Lumerical</a></li>
-<li class="toctree-l1"><a class="reference internal" href="assign-value.html">Assigning the Value of Nonlinear Material</a></li>
+<p>This documentation was developed as part of the <strong>FDTD Modeling of Coherent Multiphoton Microscopy</strong> project at the Laboratory for Optics and Biosciences (LOB), École Polytechnique, Institut Polytechnique de Paris.</p>
+<p><strong>Author</strong> <a class="reference external" href="https://farhadinia.github.io/">Mohammad Reza Farhadinia</a><br>
+<strong>Supervisor</strong> <a class="reference external" href="https://nolab.github.io/Webpage/">Dr. Nicolas Olivier</a></p>
+<p>The plugin extends nonlinear material modeling to tensor components that couple different Cartesian electric-field components. This is particularly useful in second-harmonic generation (SHG) and third-harmonic generation (THG) microscopy, where the orientation of a material and excitation polarization both affect the induced nonlinear polarization.</p>
+<div class="research-citation docutils container">
+<p><strong>Related publication</strong></p>
+<p>M. R. Farhadinia and N. Olivier, “Modeling coherent nonlinear microscopy of axially layered anisotropic materials using FDTD,” <em>Optics Express</em> <strong>34</strong>(20), 38325–38336 (2026).</p>
+<p><a class="reference external" href="https://doi.org/10.1364/OE.603121">Published article</a> · <a class="reference external" href="https://doi.org/10.6084/m9.figshare.33920149.v2">Supplementary document</a> · <a class="reference external" href="https://doi.org/10.6084/m9.figshare.33833638.v1">FDTD scripts</a> · <a class="reference external" href="https://arxiv.org/abs/2603.06189">Preprint</a></p>
+</div>
+<p>The guide assumes a local, frequency-independent nonlinear response with the tensor symmetries used in the paper. Begin with the <a class="reference internal" href="#description-of-the-material-plugin">material model</a> to understand the implementation, or go straight to <a class="reference internal" href="#install-and-configure">installation and configuration</a> if your plugin has already been compiled.</p>
+<section id="description-of-the-material-plugin">
+<span id="id1"></span><h2>Description of the material plugin<a class="headerlink" href="#description-of-the-material-plugin" title="Link to this heading">¶</a></h2>
+<section id="why-off-diagonal-terms-matter">
+<h3>Why off-diagonal terms matter<a class="headerlink" href="#why-off-diagonal-terms-matter" title="Link to this heading">¶</a></h3>
+<p>Ordinary componentwise material updates can handle a response in which <span class="math notranslate nohighlight">\(P_x\)</span> depends on <span class="math notranslate nohighlight">\(E_x\)</span>, <span class="math notranslate nohighlight">\(P_y\)</span> on <span class="math notranslate nohighlight">\(E_y\)</span> and <span class="math notranslate nohighlight">\(P_z\)</span> on <span class="math notranslate nohighlight">\(E_z\)</span>. In an anisotropic nonlinear crystal, cross terms such as <span class="math notranslate nohighlight">\(E_yE_z\)</span> or <span class="math notranslate nohighlight">\(E_x^2E_y\)</span> can contribute to the polarization along any Cartesian axis. A material model must therefore have access to all three electric-field components.</p>
+<p>Lumerical’s <a class="reference external" href="https://optics.synopsys.com/hc/en-us/articles/360034915213-Flexible-Material-Plugin-Framework">Flexible Material Plugin Framework</a> allows a custom C++ model to be called during the FDTD field-update cycle. The electric field is sampled on a staggered Yee grid, so its components are evaluated at distinct spatial positions. The plugin works with stored component values in order to evaluate the mixed nonlinear terms.</p>
+</section>
+<section id="electric-field-update">
+<span id="field-update"></span><h3>Electric-field update<a class="headerlink" href="#electric-field-update" title="Link to this heading">¶</a></h3>
+<p>At time <span class="math notranslate nohighlight">\(t_{n+1}\)</span>, the material-update expression in the original implementation is</p>
+<div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[
+\left(U_i(t_{n+1}) + \chi^{(1)}_0\right)E_i(t_{n+1})
++\varrho_i^{(2)}(t_{n+1})+\varrho_i^{(3)}(t_{n+1})
+=V_i(t_{n+1}).
+\]</div>
+</div>
+<p>Here <span class="math notranslate nohighlight">\(i\in\{x,y,z\}\)</span>, and the normalized nonlinear polarization is <span class="math notranslate nohighlight">\(\varrho_i^{(k)}=P_i^{(k)}/\varepsilon_0\)</span> for <span class="math notranslate nohighlight">\(k=2,3\)</span>.</p>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Symbol</p></th>
+<th class="head"><p>Meaning</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(E_i(t_n)\)</span></p></td>
+<td><p>Cartesian electric-field component available at the previous time step</p></td>
+</tr>
+<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(U_i\)</span> and <span class="math notranslate nohighlight">\(V_i\)</span></p></td>
+<td><p>Quantities supplied by the Lumerical material-update framework</p></td>
+</tr>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(\chi^{(1)}_0\)</span></p></td>
+<td><p>Linear susceptibility contribution for the component being updated</p></td>
+</tr>
+<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(\varrho_i^{(2)}\)</span> and <span class="math notranslate nohighlight">\(\varrho_i^{(3)}\)</span></p></td>
+<td><p>Second- and third-order polarization divided by the vacuum permittivity</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>For a sufficiently small time step, the mixed nonlinear terms can be evaluated using the stored fields at <span class="math notranslate nohighlight">\(t_n\)</span>, approximating <span class="math notranslate nohighlight">\(E_i(t_{n+1})\)</span> in the nonlinear polarization by <span class="math notranslate nohighlight">\(E_i(t_n)\)</span>. This gives an explicit update for the next field value.</p>
+<div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[
+E_i(t_{n+1}) =
+\frac{V_i(t_{n+1})-\varrho_i^{(2)}(t_{n+1})
+-\varrho_i^{(3)}(t_{n+1})}
+{U_i(t_{n+1})+\chi^{(1)}_0}.
+\]</div>
+</div>
+<p>The second- and third-order polarizations are evaluated using the stored fields at <span class="math notranslate nohighlight">\(t_n\)</span> and the contracted tensors <span class="math notranslate nohighlight">\(\mathbf d\)</span> and <span class="math notranslate nohighlight">\(\mathbf T\)</span>. If <span class="math notranslate nohighlight">\(\mathbf q_2(\mathbf E)\)</span> and <span class="math notranslate nohighlight">\(\mathbf q_3(\mathbf E)\)</span> denote the six quadratic and ten cubic field products, respectively, the update uses</p>
+<div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\begin{aligned}
+\boldsymbol{\varrho}^{(2)}(t_{n+1})&amp;\approx2\mathbf d\,\mathbf q_2(\mathbf E(t_n)),\\
+\boldsymbol{\varrho}^{(3)}(t_{n+1})&amp;\approx2\mathbf T\,\mathbf q_3(\mathbf E(t_n)).
+\end{aligned}
+\end{split}\]</div>
+</div>
+<p>The full matrices, including the exact ordering of the field products, are shown in <a class="reference internal" href="#nonlinear-properties-of-material">nonlinear properties</a>.</p>
+</section>
+<section id="field-update-algorithm">
+<span id="algorithm-lumerical-plugin-algorithm-for-calculateex-function"></span><h3>Field-update algorithm<a class="headerlink" href="#field-update-algorithm" title="Link to this heading">¶</a></h3>
+<p>The material plugin calls the C++ field-update functions in the sequence <code class="docutils literal notranslate"><span class="pre">calculateEx</span></code>, <code class="docutils literal notranslate"><span class="pre">calculateEy</span></code>, <code class="docutils literal notranslate"><span class="pre">calculateEz</span></code>. The original algorithm evaluates the nonlinear polarization components within <code class="docutils literal notranslate"><span class="pre">calculateEx</span></code> and retains the values needed by the subsequent component updates. The pseudocode summarizes this procedure.</p>
+<div class="journal-algorithm docutils container">
+<p><strong>Algorithm 1.</strong> Lumerical material plugin — <code class="docutils literal notranslate"><span class="pre">calculateEx</span></code></p>
+<p><strong>Require</strong> Tensor coefficients <span class="math notranslate nohighlight">\(T_{ij}\)</span> and <span class="math notranslate nohighlight">\(d_{ij}\)</span>.</p>
+<p><strong>Initialize</strong> <span class="math notranslate nohighlight">\(E_i(t_{n+1})\)</span>, <span class="math notranslate nohighlight">\(\varrho_i^{(k)}(t_{n+1})\)</span> and <span class="math notranslate nohighlight">\(\varrho_l^{(m)}(t_{n+1})\)</span> as equally sized zero arrays.</p>
+<ol class="arabic simple">
+<li><p><strong>for</strong> <span class="math notranslate nohighlight">\(l \gets 1\)</span> <strong>to</strong> <span class="math notranslate nohighlight">\(3\)</span> <strong>do</strong></p>
+<ol class="arabic simple">
+<li><p>Calculate <span class="math notranslate nohighlight">\(\varrho_l^{(2,3)}(t_{n+1})\)</span>.</p></li>
+</ol>
+</li>
+<li><p><strong>end for</strong></p></li>
+<li><p>Update <span class="math notranslate nohighlight">\(\varrho_i^{(k)}(t_{n+1}) \gets \varrho_l^{(m)}(t_{n+1})\)</span>.</p></li>
+<li><p>Calculate <span class="math notranslate nohighlight">\(E_x(t_{n+1})\)</span> using the field-update expression.</p></li>
+<li><p><strong>if</strong> <span class="math notranslate nohighlight">\(\varrho_i^{(k)}(t_{n+1})\)</span> is fully populated <strong>then</strong></p>
+<ol class="arabic simple">
+<li><p>Proceed to <code class="docutils literal notranslate"><span class="pre">calculateEy</span></code> and <code class="docutils literal notranslate"><span class="pre">calculateEz</span></code>.</p></li>
+</ol>
+</li>
+<li><p><strong>end if</strong></p></li>
+</ol>
+</div>
+<p>The loop index <span class="math notranslate nohighlight">\(l\)</span> runs over the three Cartesian components. The stored arrays allow the mixed products to be calculated using corresponding field samples, and the resulting polarization terms for <span class="math notranslate nohighlight">\(y\)</span> and <span class="math notranslate nohighlight">\(z\)</span> can be consumed when their individual update functions are called. Lumerical’s full-tensorial <span class="math notranslate nohighlight">\(\chi^{(2)}\)</span> example describes the component storage and field-update approach on which this algorithm is based.</p>
+</section>
+<section id="scope-and-numerical-limitations">
+<span id="model-limitations"></span><h3>Scope and numerical limitations<a class="headerlink" href="#scope-and-numerical-limitations" title="Link to this heading">¶</a></h3>
+<p>The implementation relies on the correspondence between indices in the stored <span class="math notranslate nohighlight">\(E_x\)</span>, <span class="math notranslate nohighlight">\(E_y\)</span> and <span class="math notranslate nohighlight">\(E_z\)</span> arrays. In the published work, the mesh ordering condition was satisfied for the axially layered geometries that were studied. The software can optimize the three polarizations independently in a more complicated geometry, so verify their correspondence before applying a full tensor in a new structure.</p>
+<p>The staggered sampling of the Yee cell also introduces a spatial approximation. Strong near-field gradients on very small structures require particular care and mesh-convergence tests. The published simulations used the CPU solver, neglected linear dispersion for the numerical comparisons, and used nonlinear tensors satisfying Kleinman symmetry. These are important assumptions when transferring a material model to a different experiment.</p>
+<p>For further details, see the Methods section of the <a class="reference external" href="https://doi.org/10.1364/OE.603121">research article</a> and Lumerical’s <a class="reference external" href="https://optics.ansys.com/hc/en-us/articles/360034394734-Advanced-and-custom-optical-material-models-in-FDTD-and-MODE">advanced and custom material models</a>.</p>
+</section>
+</section>
+<section id="nonlinear-properties-of-materials">
+<span id="nonlinear-properties-of-material"></span><h2>Nonlinear properties of materials<a class="headerlink" href="#nonlinear-properties-of-materials" title="Link to this heading">¶</a></h2>
+<p>The constitutive relation connects the electric displacement field to the material polarization through</p>
+<div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[
+\mathbf D = \varepsilon_0 \mathbf E+\mathbf P.
+\]</div>
+</div>
+<p>For a material with only diagonal nonlinear contributions, the componentwise polarization has the form</p>
+<div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[
+P_i=\varepsilon_0\chi^{(1)}_{ii}E_i
++\varepsilon_0\chi^{(2)}_{iii}E_i^2
++\varepsilon_0\chi^{(3)}_{iiii}E_i^3,
+\quad i\in\{x,y,z\}.
+\]</div>
+</div>
+<p>In the more general tensor notation, the response mixes the input field components.</p>
+<div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\begin{aligned}
+\varrho^{(1)}_i &amp;= \sum_j\chi^{(1)}_{ij}E_j,\\
+\varrho^{(2)}_i &amp;= \sum_{j,k}\chi^{(2)}_{ijk}E_j E_k,\\
+\varrho^{(3)}_i &amp;= \sum_{j,k,l}\chi^{(3)}_{ijkl}E_j E_k E_l.
+\end{aligned}
+\end{split}\]</div>
+</div>
+<p>We use <span class="math notranslate nohighlight">\(\varrho_i^{(k)}=P_i^{(k)}/\varepsilon_0\)</span> throughout. All field components in the products refer to the same material coordinate system. When entering tensor data, keep the axis convention, SI units, and normalization consistent with the physical coefficients of your material.</p>
+<section id="linear-response-chi-1">
+<span id="full-tensorial-chi-1"></span><h3>Linear response — <span class="math notranslate nohighlight">\(\chi^{(1)}\)</span><a class="headerlink" href="#linear-response-chi-1" title="Link to this heading">¶</a></h3>
+<div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\begin{bmatrix}
+\varrho^{(1)}_x\\
+\varrho^{(1)}_y\\
+\varrho^{(1)}_z
+\end{bmatrix}=
+\begin{bmatrix}
+\chi^{(1)}_{11}&amp;\chi^{(1)}_{12}&amp;\chi^{(1)}_{13}\\
+\chi^{(1)}_{21}&amp;\chi^{(1)}_{22}&amp;\chi^{(1)}_{23}\\
+\chi^{(1)}_{31}&amp;\chi^{(1)}_{32}&amp;\chi^{(1)}_{33}
+\end{bmatrix}
+\begin{bmatrix}
+E_x\\ E_y\\ E_z
+\end{bmatrix}.
+\end{split}\]</div>
+</div>
+<p>The matrix is the general linear relation. The plugin assignment example shown later takes the three <strong>diagonal</strong> entries via <code class="docutils literal notranslate"><span class="pre">Chi1</span></code>. For an isotropic, nonmagnetic, lossless material with refractive index <span class="math notranslate nohighlight">\(n\)</span>, the linear susceptibility is <span class="math notranslate nohighlight">\(n^2-1\)</span>. The more general case of rotated linear anisotropy requires the appropriate material axes or Lumerical grid transformation attributes.</p>
+</section>
+<section id="second-order-response-chi-2">
+<span id="full-tensorial-chi-2"></span><h3>Second-order response — <span class="math notranslate nohighlight">\(\chi^{(2)}\)</span><a class="headerlink" href="#second-order-response-chi-2" title="Link to this heading">¶</a></h3>
+<p>For a frequency-independent tensor with symmetric input indices, the 27 entries of the full rank-three tensor can be represented by 18 entries in a <span class="math notranslate nohighlight">\(3\times6\)</span> contracted matrix. With the convention <span class="math notranslate nohighlight">\(\chi^{(2)}=2d\)</span> for each corresponding component, the normalized polarization becomes</p>
+<div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\boldsymbol{\varrho}^{(2)} = 2\mathbf d\,\mathbf q_2,\quad
+\boldsymbol{\varrho}^{(2)} =
+\begin{bmatrix}
+\varrho^{(2)}_x\\
+\varrho^{(2)}_y\\
+\varrho^{(2)}_z
+\end{bmatrix}.
+\end{split}\]</div>
+</div>
+<div class="tensor-matrix docutils container">
+<div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\mathbf d =
+\begin{bmatrix}
+d_{11}&amp;d_{12}&amp;d_{13}&amp;d_{14}&amp;d_{15}&amp;d_{16}\\
+d_{21}&amp;d_{22}&amp;d_{23}&amp;d_{24}&amp;d_{25}&amp;d_{26}\\
+d_{31}&amp;d_{32}&amp;d_{33}&amp;d_{34}&amp;d_{35}&amp;d_{36}
+\end{bmatrix}.
+\end{split}\]</div>
+</div>
+</div>
+<p>The corresponding field-product vector is</p>
+<div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[
+\mathbf q_2 =
+\begin{bmatrix}
+E_x^2 &amp; E_y^2 &amp; E_z^2 &amp; 2E_yE_z &amp; 2E_xE_z &amp; 2E_xE_y
+\end{bmatrix}^{\mathsf T}.
+\]</div>
+</div>
+<p>The rows describe the output polarization direction. The six columns correspond to the field products <code class="docutils literal notranslate"><span class="pre">xx</span></code>, <code class="docutils literal notranslate"><span class="pre">yy</span></code>, <code class="docutils literal notranslate"><span class="pre">zz</span></code>, <code class="docutils literal notranslate"><span class="pre">yz</span></code>, <code class="docutils literal notranslate"><span class="pre">xz</span></code> and <code class="docutils literal notranslate"><span class="pre">xy</span></code>. The factor of two on mixed products accounts for the two permutations of the input indices. A nonzero <span class="math notranslate nohighlight">\(d_{14}\)</span>, for instance, produces a contribution <span class="math notranslate nohighlight">\(4d_{14}E_yE_z\)</span> to <span class="math notranslate nohighlight">\(\varrho_x^{(2)}\)</span>.</p>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Plugin field</p></th>
+<th class="head"><p>Field product</p></th>
+<th class="head"><p>Entries (x, y, z)</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">d1</span></code></p></td>
+<td><p><span class="math notranslate nohighlight">\(E_x^2\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(d_{11},d_{21},d_{31}\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">d2</span></code></p></td>
+<td><p><span class="math notranslate nohighlight">\(E_y^2\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(d_{12},d_{22},d_{32}\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">d3</span></code></p></td>
+<td><p><span class="math notranslate nohighlight">\(E_z^2\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(d_{13},d_{23},d_{33}\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">d4</span></code></p></td>
+<td><p><span class="math notranslate nohighlight">\(2E_yE_z\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(d_{14},d_{24},d_{34}\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">d5</span></code></p></td>
+<td><p><span class="math notranslate nohighlight">\(2E_xE_z\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(d_{15},d_{25},d_{35}\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">d6</span></code></p></td>
+<td><p><span class="math notranslate nohighlight">\(2E_xE_y\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(d_{16},d_{26},d_{36}\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The coefficients <span class="math notranslate nohighlight">\(d_{ij}\)</span> have SI units of <span class="math notranslate nohighlight">\(\mathrm{m/V}\)</span>. If a source reports values in <span class="math notranslate nohighlight">\(\mathrm{pm/V}\)</span>, multiply by <span class="math notranslate nohighlight">\(10^{-12}\)</span> when preparing the inputs. Confirm whether your data use <span class="math notranslate nohighlight">\(d\)</span> or <span class="math notranslate nohighlight">\(\chi^{(2)}\)</span> to avoid a factor-of-two error.</p>
+</section>
+<section id="third-order-response-chi-3">
+<span id="full-tensorial-chi-3"></span><h3>Third-order response — <span class="math notranslate nohighlight">\(\chi^{(3)}\)</span><a class="headerlink" href="#third-order-response-chi-3" title="Link to this heading">¶</a></h3>
+<p>The corresponding rank-four tensor contains 81 entries before input-index symmetry is taken into account. For the material model used here, symmetric input products reduce the representation to a <span class="math notranslate nohighlight">\(3\times10\)</span> matrix. Using the original plugin convention for <span class="math notranslate nohighlight">\(T\)</span>,</p>
+<div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\boldsymbol{\varrho}^{(3)}=2\mathbf T\,\mathbf q_3,\quad
+\boldsymbol{\varrho}^{(3)} =
+\begin{bmatrix}
+\varrho^{(3)}_x\\
+\varrho^{(3)}_y\\
+\varrho^{(3)}_z
+\end{bmatrix}.
+\end{split}\]</div>
+</div>
+<div class="tensor-matrix docutils container">
+<div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\mathbf T =
+\begin{bmatrix}
+T_{11}&amp;T_{12}&amp;T_{13}&amp;T_{14}&amp;T_{15}&amp;T_{16}&amp;T_{17}&amp;T_{18}&amp;T_{19}&amp;T_{1,10}\\
+T_{21}&amp;T_{22}&amp;T_{23}&amp;T_{24}&amp;T_{25}&amp;T_{26}&amp;T_{27}&amp;T_{28}&amp;T_{29}&amp;T_{2,10}\\
+T_{31}&amp;T_{32}&amp;T_{33}&amp;T_{34}&amp;T_{35}&amp;T_{36}&amp;T_{37}&amp;T_{38}&amp;T_{39}&amp;T_{3,10}
+\end{bmatrix}.
+\end{split}\]</div>
+</div>
+</div>
+<p>The associated field-product vector is</p>
+<div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\mathbf q_3 =
+\begin{bmatrix}
+E_x^3\\
+E_y^3\\
+E_z^3\\
+3E_z^2E_x\\
+3E_z^2E_y\\
+3E_y^2E_z\\
+3E_y^2E_x\\
+3E_x^2E_y\\
+3E_x^2E_z\\
+6E_xE_yE_z
+\end{bmatrix}.
+\end{split}\]</div>
+</div>
+<p>The multiplicities 3 and 6 account for the three permutations of two repeated indices and the six permutations of three distinct indices, respectively. As an example, <span class="math notranslate nohighlight">\(T_{17}\)</span> couples <span class="math notranslate nohighlight">\(E_y^2E_x\)</span> to the <span class="math notranslate nohighlight">\(x\)</span> polarization. The factor of two outside the matrix is part of the original <span class="math notranslate nohighlight">\(T\)</span> convention. If you start from uncontracted <span class="math notranslate nohighlight">\(\chi^{(3)}\)</span> components, account for that convention before assigning the coefficients.</p>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Plugin field</p></th>
+<th class="head"><p>Field product</p></th>
+<th class="head"><p>Entries (x, y, z)</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">T1</span></code></p></td>
+<td><p><span class="math notranslate nohighlight">\(E_x^3\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(T_{11},T_{21},T_{31}\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">T2</span></code></p></td>
+<td><p><span class="math notranslate nohighlight">\(E_y^3\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(T_{12},T_{22},T_{32}\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">T3</span></code></p></td>
+<td><p><span class="math notranslate nohighlight">\(E_z^3\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(T_{13},T_{23},T_{33}\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">T4</span></code></p></td>
+<td><p><span class="math notranslate nohighlight">\(3E_z^2E_x\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(T_{14},T_{24},T_{34}\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">T5</span></code></p></td>
+<td><p><span class="math notranslate nohighlight">\(3E_z^2E_y\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(T_{15},T_{25},T_{35}\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">T6</span></code></p></td>
+<td><p><span class="math notranslate nohighlight">\(3E_y^2E_z\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(T_{16},T_{26},T_{36}\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">T7</span></code></p></td>
+<td><p><span class="math notranslate nohighlight">\(3E_y^2E_x\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(T_{17},T_{27},T_{37}\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">T8</span></code></p></td>
+<td><p><span class="math notranslate nohighlight">\(3E_x^2E_y\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(T_{18},T_{28},T_{38}\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">T9</span></code></p></td>
+<td><p><span class="math notranslate nohighlight">\(3E_x^2E_z\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(T_{19},T_{29},T_{39}\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">T10</span></code></p></td>
+<td><p><span class="math notranslate nohighlight">\(6E_xE_yE_z\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(T_{1,10},T_{2,10},T_{3,10}\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The SI unit for the third-order susceptibility coefficients is <span class="math notranslate nohighlight">\(\mathrm{m^2/V^2}\)</span>. The original property labels in Lumerical use the text <code class="docutils literal notranslate"><span class="pre">(m/VV)</span></code>, preserved in the API examples. The symbols <code class="docutils literal notranslate"><span class="pre">T_110</span></code>, <code class="docutils literal notranslate"><span class="pre">T_210</span></code> and <code class="docutils literal notranslate"><span class="pre">T_310</span></code> in those scripts designate the tenth column.</p>
+</section>
+<section id="material-examples">
+<span id="different-materials"></span><h3>Material examples<a class="headerlink" href="#material-examples" title="Link to this heading">¶</a></h3>
+<section id="isotropic-chi-3">
+<span id="id2"></span><h4>Isotropic <span class="math notranslate nohighlight">\(\chi^{(3)}\)</span><a class="headerlink" href="#isotropic-chi-3" title="Link to this heading">¶</a></h4>
+<p>When the third-order response is isotropic and satisfies the tensor symmetry used in the paper, its elements can be expressed in terms of a single scalar <span class="math notranslate nohighlight">\(\chi_0\)</span> and Kronecker deltas.</p>
+<div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[
+\chi_{ijkl}^{(3)}=\chi_0
+(\delta_{ij}\delta_{kl}+\delta_{ik}\delta_{jl}+\delta_{il}\delta_{jk}).
+\]</div>
+</div>
+<p>With the same product ordering as above, the reduced susceptibility matrix is</p>
+<div class="tensor-matrix docutils container">
+<div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\chi_0\begin{bmatrix}
+3&amp;0&amp;0&amp;1&amp;0&amp;0&amp;1&amp;0&amp;0&amp;0\\
+0&amp;3&amp;0&amp;0&amp;1&amp;0&amp;0&amp;1&amp;0&amp;0\\
+0&amp;0&amp;3&amp;0&amp;0&amp;1&amp;0&amp;0&amp;1&amp;0
+\end{bmatrix}.
+\end{split}\]</div>
+</div>
+</div>
+<p>The diagonal component <span class="math notranslate nohighlight">\(\chi^{(3)}_{xxxx}\)</span> equals <span class="math notranslate nohighlight">\(3\chi_0\)</span>, whereas the mixed components such as <span class="math notranslate nohighlight">\(\chi^{(3)}_{xxyy}\)</span> equal <span class="math notranslate nohighlight">\(\chi_0\)</span>. Consequently the instantaneous nonlinear polarization is proportional to <span class="math notranslate nohighlight">\(\mathbf E(E_x^2+E_y^2+E_z^2)\)</span>. This symmetry provides a simple check of the full-tensorial model. The scalar-isotropic plugin is convenient when this material symmetry is sufficient.</p>
+</section>
+<section id="calcite-calcium-carbonate-mathrm-caco-3">
+<span id="calcite-calcium-carbonate-caco-3"></span><h4>Calcite (calcium carbonate, <span class="math notranslate nohighlight">\(\mathrm{CaCO_3}\)</span>)<a class="headerlink" href="#calcite-calcium-carbonate-mathrm-caco-3" title="Link to this heading">¶</a></h4>
+<p>The original documentation includes the following contracted <span class="math notranslate nohighlight">\(\chi^{(3)}\)</span> pattern for calcite.</p>
+<div class="tensor-matrix docutils container">
+<div class="math-wrapper docutils container">
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\begin{bmatrix}
+\chi_{11}&amp;0&amp;0&amp;\chi_{14}&amp;0&amp;0&amp;\tfrac13\chi_{11}&amp;0&amp;0&amp;\chi_{1,10}\\
+0&amp;\chi_{11}&amp;0&amp;0&amp;\chi_{14}&amp;-\chi_{1,10}&amp;0&amp;\tfrac13\chi_{11}&amp;\chi_{1,10}&amp;0\\
+0&amp;-\chi_{38}&amp;\chi_{33}&amp;0&amp;0&amp;\chi_{36}&amp;0&amp;\chi_{38}&amp;\chi_{36}&amp;0
+\end{bmatrix}.
+\end{split}\]</div>
+</div>
+</div>
+<p>The zero entries, repeated entries and signs reflect the chosen tensor symmetry and crystal-axis convention. Treat this as a pattern of coefficients rather than a numerical dataset. For a particular calcite sample, obtain the appropriate values and reference axes from the material data, apply any necessary coordinate rotation, and convert to the <span class="math notranslate nohighlight">\(T\)</span> convention used by the plugin.</p>
+</section>
+</section>
+</section>
+<section id="install-and-configure-the-material-plugin">
+<span id="install-and-configure"></span><span id="assigning-the-value-of-nonlinear-material"></span><h2>Install and configure the material plugin<a class="headerlink" href="#install-and-configure-the-material-plugin" title="Link to this heading">¶</a></h2>
+<p>Two workflows are described here. The graphical method is convenient for entering or inspecting a small number of coefficients. The Python API is more convenient for reproducible material definitions, parameter sweeps and repeated simulations.</p>
+<section id="install-the-plugin-in-lumerical">
+<span id="install-plugin"></span><span id="adding-the-material-plugin-to-lumerical"></span><h3>Install the plugin in Lumerical<a class="headerlink" href="#install-the-plugin-in-lumerical" title="Link to this heading">¶</a></h3>
+<section id="build-the-material-dll">
+<h4>Build the material DLL<a class="headerlink" href="#build-the-material-dll" title="Link to this heading">¶</a></h4>
+<p>The plugin is a compiled C++ material model. If you already have a compatible binary for the selected <a class="reference internal" href="#versions">plugin version</a>, proceed to installation. Otherwise, the paper’s <a class="reference external" href="https://doi.org/10.6084/m9.figshare.33920149.v2">supplementary document</a>, Section 1, describes how the research model was constructed using the following Lumerical sample projects.</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">lorentzexample.zip</span></code> provides the project structure for building a material DLL.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">chi2_dtensor_v1p1.zip</span></code> provides the existing full-tensorial second-order implementation, including its component-update and storage routines.</p></li>
 </ul>
+<p>Obtain these templates from the vendor’s <a class="reference external" href="https://optics.ansys.com/hc/en-us/articles/360034394734-Advanced-and-custom-optical-material-models-in-FDTD-and-MODE">advanced and custom material models</a> resources.</p>
+<ol class="arabic simple">
+<li><p>Open a copy of the Lorentz material project in Visual Studio. The authors used Visual Studio 2013 for the documented build. Use compiler and SDK versions appropriate to your installed Lumerical release.</p></li>
+<li><p>Follow the supplement’s implementation instructions to adapt the C++ source and material-specific header, retaining the interface header <code class="docutils literal notranslate"><span class="pre">imaterialplugin.h</span></code>. In the combined model, each material-property vector supplies three components. Its registered inputs consist of the linear susceptibility, the six <span class="math notranslate nohighlight">\(d\)</span> columns and the ten <span class="math notranslate nohighlight">\(T\)</span> columns. The C++ definition must also include the terminating entry expected by the plugin framework.</p></li>
+<li><p>Use a distinct registered name and identifier for each variant of the plugin. Ensure the source, header and property registration agree about the number and order of coefficients. The field-update implementation uses the routines described in the <a class="reference internal" href="#algorithm-lumerical-plugin-algorithm-for-calculateex-function">algorithm</a>.</p></li>
+<li><p>Build the Windows project for <strong>Release</strong>, <strong>x64</strong>. Look for the resulting DLL in the project’s build-output directory, typically <code class="docutils literal notranslate"><span class="pre">x64\Release</span></code>, before installing it.</p></li>
+</ol>
+<p>The linked supplement contains the exact implementation fragments. Follow those source instructions when preparing a binary. The original Lumerical sample projects must be obtained from the vendor under their distribution terms.</p>
+</section>
+<section id="place-the-compiled-plugin">
+<h4>Place the compiled plugin<a class="headerlink" href="#place-the-compiled-plugin" title="Link to this heading">¶</a></h4>
+<ol class="arabic simple">
+<li><p>Obtain the compiled material DLL that corresponds to your Lumerical release and operating system. The documentation repository currently contains the guide and examples. The <a class="reference external" href="https://doi.org/10.6084/m9.figshare.33833638.v1">published Lumerical FDTD scripts</a> provide the simulation scripts associated with the paper.</p></li>
+<li><p>Close the Lumerical application before installing the file.</p></li>
+<li><p>Locate the <code class="docutils literal notranslate"><span class="pre">bin\plugins\materials</span></code> directory within the Lumerical installation. Copy the compiled Windows <code class="docutils literal notranslate"><span class="pre">.dll</span></code> file into that directory. The original guide gives this destination pattern.</p></li>
+</ol>
+<div class="literal-block-wrapper docutils container" id="id3">
+<div class="code-block-caption"><span class="caption-text">Windows · plugin destination</span><a class="headerlink" href="#id3" title="Link to this code">¶</a></div>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>?:\???\Lumerical\v###\bin\plugins\materials\File_Name.dll
+</pre></div>
+</div>
+</div>
+<p>For the original v212 installation, the example folder is <code class="docutils literal notranslate"><span class="pre">C:\Program</span> <span class="pre">Files\Lumerical\v212\bin\plugins\materials</span></code>. Substitute your installation drive, root and release number. On Linux, Lumerical uses a compatible shared-object (<code class="docutils literal notranslate"><span class="pre">.so</span></code>) plugin. Refer to the <a class="reference external" href="https://optics.synopsys.com/hc/en-us/articles/360034915213-Flexible-Material-Plugin-Framework">material plugin framework documentation</a> for the applicable installation layout.</p>
+<ol class="arabic simple" start="4">
+<li><p>Restart FDTD and open the Material Database. If the binary loads correctly, its registered material type will appear under <strong>Add</strong>. Use the actual registered name shown by the database when calling the Python API.</p></li>
+</ol>
+<p>If the type does not appear, check that the binary is built for your platform and installed release, that it is in the correct materials directory, and that any required runtime dependencies are available.</p>
+<p>For reproducing the article’s simulations, enter the appropriate custom materials using the instructions in Sections 2A–2D of the <a class="reference external" href="https://doi.org/10.6084/m9.figshare.33920149.v2">supplementary document</a>, or import a compatible material database file (<code class="docutils literal notranslate"><span class="pre">.mdf</span></code>) if you have one. The material names referenced in any Lumerical script must match the installed database entries. Once the materials are defined, the simulation scripts can be run in the Lumerical scripting environment, or the simulation can be configured through the Python API.</p>
+</section>
+</section>
+<section id="method-1-lumerical-material-database">
+<span id="handy-method"></span><h3>Method 1 — Lumerical Material Database<a class="headerlink" href="#method-1-lumerical-material-database" title="Link to this heading">¶</a></h3>
+<section id="open-the-material-database">
+<h4>Open the Material Database<a class="headerlink" href="#open-the-material-database" title="Link to this heading">¶</a></h4>
+<p>Start Lumerical FDTD and choose <strong>Materials</strong> from the main toolbar. The database is the central list of material definitions available to the simulation. Creating a new material here lets you reuse the same coefficients across multiple simulation objects.</p>
+<figure class="align-default" id="id4">
+<img alt="Lumerical FDTD toolbar with the Materials button highlighted." class="setup-figure" src="_images/Assigning_Value_1.jpg" />
+<figcaption>
+<p><span class="caption-text">The Materials button in the FDTD interface.</span><a class="headerlink" href="#id4" title="Link to this image">¶</a></p>
+</figcaption>
+</figure>
+</section>
+<section id="add-a-new-material">
+<h4>Add a new material<a class="headerlink" href="#add-a-new-material" title="Link to this heading">¶</a></h4>
+<p>In the Material Database, click <strong>Add</strong>. Choose the plugin type corresponding to the nonlinear response you want to model. The screenshots are from the original documentation and illustrate the menu in the release used at the time.</p>
+<figure class="align-default" id="id5">
+<img alt="Lumerical Material Database with the Add button highlighted." class="setup-figure" src="_images/Assigning_Value_2.jpg" />
+<figcaption>
+<p><span class="caption-text">The Add command creates a new entry in the material list.</span><a class="headerlink" href="#id5" title="Link to this image">¶</a></p>
+</figcaption>
+</figure>
+<figure class="align-default" id="id6">
+<img alt="Material type menu with Chi_Three_Full_Tensorial_ISO_V_1_0_0 selected." class="setup-figure" src="_images/Assigning_Value_3.jpg" />
+<figcaption>
+<p><span class="caption-text">The installed isotropic third-order material in the selection menu.</span><a class="headerlink" href="#id6" title="Link to this image">¶</a></p>
+</figcaption>
+</figure>
+<p>Rename the resulting material to a meaningful, unique name before entering coefficients. Keep that name available for the geometry assignment or the Python API.</p>
+</section>
+<section id="isotropic-third-order-material">
+<span id="isotropic-chi-3-gui"></span><h4>Isotropic third-order material<a class="headerlink" href="#isotropic-third-order-material" title="Link to this heading">¶</a></h4>
+<p>Select the isotropic <span class="math notranslate nohighlight">\(\chi^{(3)}\)</span> material if the nonlinear tensor is represented by a scalar. In the original material dialog, <strong>Anisotropy</strong> is set to <strong>None</strong>, and the two available parameters are <code class="docutils literal notranslate"><span class="pre">Chi1</span></code> and <code class="docutils literal notranslate"><span class="pre">Chi3</span></code>. <code class="docutils literal notranslate"><span class="pre">Chi1</span></code> describes the linear susceptibility, while <code class="docutils literal notranslate"><span class="pre">Chi3</span></code> is the scalar coefficient of the selected nonlinear model.</p>
+<figure class="align-default" id="id7">
+<img alt="Isotropic plugin material properties showing Chi1 and Chi3." class="setup-figure" src="_images/Assigning_Value_4.jpg" />
+<figcaption>
+<p><span class="caption-text">The original isotropic plugin with two scalar material parameters.</span><a class="headerlink" href="#id7" title="Link to this image">¶</a></p>
+</figcaption>
+</figure>
+<p>Enter the values using the conventions of the installed plugin and confirm the dialog. When a base material is also used, check the plugin’s linear-susceptibility convention so that the linear response is included consistently.</p>
+</section>
+<section id="full-tensorial-nonlinear-material">
+<span id="anisotropic"></span><h4>Full-tensorial nonlinear material<a class="headerlink" href="#full-tensorial-nonlinear-material" title="Link to this heading">¶</a></h4>
+<p>Choose the plugin supporting the required nonlinear orders. In the original combined second- and third-order material, select <strong>Diagonal</strong> under Anisotropy and set <strong>Base Material</strong> to <strong>None</strong> for the demonstrated standalone material configuration. The three columns <code class="docutils literal notranslate"><span class="pre">xx</span></code>, <code class="docutils literal notranslate"><span class="pre">yy</span></code> and <code class="docutils literal notranslate"><span class="pre">zz</span></code> in the dialog correspond to the three output polarization components of each vector of coefficients.</p>
+<figure class="align-default" id="id8">
+<img alt="Combined anisotropic plugin showing Chi1 and d and T coefficient rows in xx, yy and zz columns." class="setup-figure" src="_images/Assigning_Value_5.jpg" />
+<figcaption>
+<p><span class="caption-text">The full-tensorial material properties expose all contracted columns as three-component rows.</span><a class="headerlink" href="#id8" title="Link to this image">¶</a></p>
+</figcaption>
+</figure>
+<p>Fill in <code class="docutils literal notranslate"><span class="pre">Chi1</span></code> with the linear diagonal susceptibilities. Enter the <span class="math notranslate nohighlight">\(d\)</span>-matrix columns in fields <code class="docutils literal notranslate"><span class="pre">d1</span></code>–<code class="docutils literal notranslate"><span class="pre">d6</span></code> and the <span class="math notranslate nohighlight">\(T\)</span>-matrix columns in <code class="docutils literal notranslate"><span class="pre">T1</span></code>–<code class="docutils literal notranslate"><span class="pre">T10</span></code> when they are exposed by the chosen version. For example, <code class="docutils literal notranslate"><span class="pre">d4</span></code> contains <span class="math notranslate nohighlight">\([d_{14},d_{24},d_{34}]\)</span>, which specifies the contributions of <span class="math notranslate nohighlight">\(2E_yE_z\)</span> to the three polarization components.</p>
+<p>The <strong>Diagonal</strong> GUI setting controls how the plugin’s parameters are supplied. The mixed products within the nonlinear tensor still allow off-diagonal nonlinear coupling. Inspect the entries, save the material, and assign the new material name to the relevant structure in the Object Properties dialog.</p>
+</section>
+</section>
+<section id="method-2-python-api">
+<span id="python-api"></span><h3>Method 2 — Python API<a class="headerlink" href="#method-2-python-api" title="Link to this heading">¶</a></h3>
+<p>The blocks below display the original Python code from the published notebook. They are static references with copy controls. To use them, you need a compatible local installation of Lumerical with its <code class="docutils literal notranslate"><span class="pre">lumapi.py</span></code> interface, access to the FDTD solver and the installed material plugin.</p>
+<section id="step-1-load-the-api-and-start-fdtd">
+<h4>Step 1. Load the API and start FDTD<a class="headerlink" href="#step-1-load-the-api-and-start-fdtd" title="Link to this heading">¶</a></h4>
+<p>The initialization imports NumPy and Python’s OS and import utilities, registers the Lumerical Python directory for DLL lookup on Windows, and loads the <code class="docutils literal notranslate"><span class="pre">lumapi.py</span></code> module from its installation location. The resulting <code class="docutils literal notranslate"><span class="pre">fdtd</span></code> object represents the FDTD session through which subsequent material commands are issued.</p>
+<p>The paths containing <code class="docutils literal notranslate"><span class="pre">...</span></code> and <code class="docutils literal notranslate"><span class="pre">v###</span></code> are placeholders in the original example. Use the actual path and release on your system when adapting the example locally.</p>
+<div class="literal-block-wrapper docutils container" id="original-code-4">
+<div class="code-block-caption"><span class="caption-text">Python · initialize the Lumerical session</span><a class="headerlink" href="#original-code-4" title="Link to this code">¶</a></div>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># Setting Up #</span>
+
+<span class="c1"># Python Libraries #</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">importlib.util</span>
+
+<span class="n">os</span><span class="o">.</span><span class="n">add_dll_directory</span><span class="p">(</span><span class="s2">"...</span><span class="se">\\</span><span class="s2">Lumerical</span><span class="se">\\</span><span class="s2">v###</span><span class="se">\\</span><span class="s2">api</span><span class="se">\\</span><span class="s2">python"</span><span class="p">)</span>
+<span class="n">spec</span> <span class="o">=</span> <span class="n">importlib</span><span class="o">.</span><span class="n">util</span><span class="o">.</span><span class="n">spec_from_file_location</span><span class="p">(</span><span class="s1">'lumapi'</span><span class="p">,</span> <span class="s1">'...</span><span class="se">\\</span><span class="s1">Lumerical</span><span class="se">\\</span><span class="s1">v###</span><span class="se">\\</span><span class="s1">api</span><span class="se">\\</span><span class="s1">python</span><span class="se">\\</span><span class="s1">lumapi.py'</span><span class="p">)</span>
+<span class="n">lumapi</span> <span class="o">=</span> <span class="n">importlib</span><span class="o">.</span><span class="n">util</span><span class="o">.</span><span class="n">module_from_spec</span><span class="p">(</span><span class="n">spec</span><span class="p">)</span>
+<span class="n">spec</span><span class="o">.</span><span class="n">loader</span><span class="o">.</span><span class="n">exec_module</span><span class="p">(</span><span class="n">lumapi</span><span class="p">)</span>
+<span class="n">fdtd</span> <span class="o">=</span> <span class="n">lumapi</span><span class="o">.</span><span class="n">FDTD</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<p>After initialization, confirm that FDTD opened and that no API-loading or licensing error occurred. Keep the same session for the remaining steps.</p>
+</section>
+<section id="step-2-create-and-name-the-material">
+<h4>Step 2. Create and name the material<a class="headerlink" href="#step-2-create-and-name-the-material" title="Link to this heading">¶</a></h4>
+<p>The <code class="docutils literal notranslate"><span class="pre">addmaterial</span></code> command creates a Material Database entry of the specified registered type. The next calls give it an identifiable name and configure the diagonal parameter interface used for the tensor coefficient vectors. Substitute the registered plugin name and a consistent user-defined material name when using the example.</p>
+<div class="literal-block-wrapper docutils container" id="original-code-5">
+<div class="code-block-caption"><span class="caption-text">Python · create the material</span><a class="headerlink" href="#original-code-5" title="Link to this code">¶</a></div>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># Adding the Plugin Material #</span>
+
+<span class="n">MyMaterial</span> <span class="o">=</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">addmaterial</span><span class="p">(</span><span class="s2">"Plugin_Name"</span><span class="p">)</span>
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="n">MyMaterial</span><span class="p">,</span><span class="s2">"name"</span><span class="p">,</span><span class="s2">"Your_Desired_Name"</span><span class="p">)</span>
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Your_Desired_Name"</span><span class="p">,</span> <span class="s2">"Anisotropy"</span><span class="p">,</span> <span class="s2">"Diagonal"</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<p>The original illustrative name <code class="docutils literal notranslate"><span class="pre">Your_Desired_Name</span></code> identifies the database entry for the rest of the workflow. Use the combined second- and third-order plugin if you intend to use both sets of fields in the following examples.</p>
+</section>
+<section id="step-3-define-the-susceptibility-coefficients">
+<h4>Step 3. Define the susceptibility coefficients<a class="headerlink" href="#step-3-define-the-susceptibility-coefficients" title="Link to this heading">¶</a></h4>
+<p>The linear response is specified by <code class="docutils literal notranslate"><span class="pre">Chi_11</span></code>, <code class="docutils literal notranslate"><span class="pre">Chi_22</span></code> and <code class="docutils literal notranslate"><span class="pre">Chi_33</span></code>. The 18 variables named <code class="docutils literal notranslate"><span class="pre">d_ij</span></code> represent the components of the second-order coefficient matrix. Thirty variables <code class="docutils literal notranslate"><span class="pre">T_ij</span></code> store the third-order coefficients in the precise order defined in the tensor section.</p>
+<p>The following numerical values illustrate how those variables are populated. The second-order terms are zero, while a selection of cubic terms is nonzero. These are the original example’s values. For quantitative simulations, substitute the coefficients of the material you are studying, in SI units and with the appropriate tensor convention.</p>
+<div class="literal-block-wrapper docutils container" id="original-code-6">
+<div class="code-block-caption"><span class="caption-text">Python · define linear and nonlinear coefficients</span><a class="headerlink" href="#original-code-6" title="Link to this code">¶</a></div>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">Chi_11</span> <span class="o">=</span> <span class="mi">3</span><span class="p">;</span> <span class="n">Chi_22</span> <span class="o">=</span> <span class="mi">3</span><span class="p">;</span> <span class="n">Chi_33</span> <span class="o">=</span> <span class="mi">3</span><span class="p">;</span>
+
+<span class="n">d_11</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">d_12</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">d_13</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">d_14</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">d_15</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">d_16</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
+<span class="n">d_21</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">d_22</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">d_23</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">d_24</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">d_25</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">d_26</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> 
+<span class="n">d_31</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">d_32</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">d_33</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">d_34</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">d_35</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">d_36</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
+
+<span class="n">T_11</span> <span class="o">=</span> <span class="mf">9e-16</span><span class="p">;</span> <span class="n">T_12</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_13</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_14</span> <span class="o">=</span> <span class="mf">9e-16</span><span class="p">;</span> <span class="n">T_15</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_16</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_17</span> <span class="o">=</span> <span class="mf">9e-16</span><span class="p">;</span> <span class="n">T_18</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_19</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_110</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
+<span class="n">T_21</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_22</span> <span class="o">=</span> <span class="mf">9e-16</span><span class="p">;</span> <span class="n">T_23</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_24</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_25</span> <span class="o">=</span> <span class="mf">9e-16</span><span class="p">;</span> <span class="n">T_26</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_27</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_28</span> <span class="o">=</span> <span class="mf">9e-16</span><span class="p">;</span> <span class="n">T_29</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_210</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> 
+<span class="n">T_31</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_32</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_33</span> <span class="o">=</span> <span class="mf">9e-16</span><span class="p">;</span> <span class="n">T_34</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_35</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_36</span> <span class="o">=</span> <span class="mf">9e-16</span><span class="p">;</span> <span class="n">T_37</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_38</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_39</span> <span class="o">=</span> <span class="mf">9e-16</span><span class="p">;</span> <span class="n">T_310</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
+</pre></div>
+</div>
 </div>
 </section>
+<section id="step-4-pack-the-coefficients-into-lumerical-arrays">
+<h4>Step 4. Pack the coefficients into Lumerical arrays<a class="headerlink" href="#step-4-pack-the-coefficients-into-lumerical-arrays" title="Link to this heading">¶</a></h4>
+<p>The API expects the material properties to contain arrays of shape <span class="math notranslate nohighlight">\(1\times3\)</span> in the full-tensorial diagonal interface. The script allocates one array for the linear diagonal entries, six arrays for the columns of <span class="math notranslate nohighlight">\(d\)</span>, and ten arrays for the columns of <span class="math notranslate nohighlight">\(T\)</span>.</p>
+<p>The zero-based indices 0, 1 and 2 correspond to the <span class="math notranslate nohighlight">\(x\)</span>, <span class="math notranslate nohighlight">\(y\)</span> and <span class="math notranslate nohighlight">\(z\)</span> output components. As an example, <code class="docutils literal notranslate"><span class="pre">d1</span></code> packs <span class="math notranslate nohighlight">\(d_{11}\)</span>, <span class="math notranslate nohighlight">\(d_{21}\)</span> and <span class="math notranslate nohighlight">\(d_{31}\)</span>, rather than a row of the <span class="math notranslate nohighlight">\(d\)</span> matrix. The same mapping applies to each of the ten third-order columns. This arrangement reproduces the three columns of the original GUI.</p>
+<div class="literal-block-wrapper docutils container" id="original-code-7">
+<div class="code-block-caption"><span class="caption-text">Python · organize the tensor vectors</span><a class="headerlink" href="#original-code-7" title="Link to this code">¶</a></div>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">Chi1</span> <span class="o">=</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">matrix</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">)</span>
 
-    <script type="text/x-thebe-config">
-    {
-        requestKernel: true,
-        binderOptions: {
-            repo: "binder-examples/jupyter-stacks-datascience",
-            ref: "master",
-        },
-        codeMirrorConfig: {
-            theme: "abcdef",
-            mode: "python"
-        },
-        kernelOptions: {
-            name: "python3",
-            path: "./."
-        },
-        predefinedOutput: true
-    }
-    </script>
-    <script>kernelName = 'python3'</script>
+<span class="n">d1</span><span class="p">,</span> <span class="n">d2</span><span class="p">,</span> <span class="n">d3</span> <span class="o">=</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">matrix</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">),</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">matrix</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">),</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">matrix</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">)</span>
+<span class="n">d4</span><span class="p">,</span> <span class="n">d5</span><span class="p">,</span> <span class="n">d6</span> <span class="o">=</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">matrix</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">),</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">matrix</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">),</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">matrix</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">)</span> 
 
-                </article>
-              
+<span class="n">T1</span><span class="p">,</span> <span class="n">T2</span><span class="p">,</span> <span class="n">T3</span><span class="p">,</span> <span class="n">T4</span><span class="p">,</span> <span class="n">T5</span>  <span class="o">=</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">matrix</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">),</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">matrix</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">),</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">matrix</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">),</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">matrix</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">),</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">matrix</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">)</span> 
+<span class="n">T6</span><span class="p">,</span> <span class="n">T7</span><span class="p">,</span> <span class="n">T8</span><span class="p">,</span> <span class="n">T9</span><span class="p">,</span> <span class="n">T10</span> <span class="o">=</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">matrix</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">),</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">matrix</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">),</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">matrix</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">),</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">matrix</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">),</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">matrix</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">)</span> 
 
-              
-              
-              
-              
-                <footer class="prev-next-footer d-print-none">
-                  
-<div class="prev-next-area">
-    <a class="right-next"
-       href="description.html"
-       title="next page">
-      <div class="prev-next-info">
-        <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">Description of the Material Plugin</p>
-      </div>
-      <i class="fa-solid fa-angle-right"></i>
-    </a>
+<span class="n">Chi1</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="n">Chi_11</span><span class="p">;</span> 
+<span class="n">Chi1</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">Chi_22</span><span class="p">;</span> 
+<span class="n">Chi1</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="n">Chi_33</span><span class="p">;</span> 
+
+<span class="n">d1</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_11</span><span class="p">;</span> <span class="n">d1</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_21</span><span class="p">;</span> <span class="n">d1</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_31</span><span class="p">;</span> 
+<span class="n">d2</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_12</span><span class="p">;</span> <span class="n">d2</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_22</span><span class="p">;</span> <span class="n">d2</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_32</span><span class="p">;</span> 
+<span class="n">d3</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_13</span><span class="p">;</span> <span class="n">d3</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_23</span><span class="p">;</span> <span class="n">d3</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_33</span><span class="p">;</span> 
+<span class="n">d4</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_14</span><span class="p">;</span> <span class="n">d4</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_24</span><span class="p">;</span> <span class="n">d4</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_34</span><span class="p">;</span> 
+<span class="n">d5</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_15</span><span class="p">;</span> <span class="n">d5</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_25</span><span class="p">;</span> <span class="n">d5</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_35</span><span class="p">;</span> 
+<span class="n">d6</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_16</span><span class="p">;</span> <span class="n">d6</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_26</span><span class="p">;</span> <span class="n">d6</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_36</span><span class="p">;</span> 
+
+<span class="n">T1</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_11</span><span class="p">;</span> <span class="n">T1</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_21</span><span class="p">;</span> <span class="n">T1</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_31</span><span class="p">;</span> 
+<span class="n">T2</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_12</span><span class="p">;</span> <span class="n">T2</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_22</span><span class="p">;</span> <span class="n">T2</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_32</span><span class="p">;</span> 
+<span class="n">T3</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_13</span><span class="p">;</span> <span class="n">T3</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_23</span><span class="p">;</span> <span class="n">T3</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_33</span><span class="p">;</span> 
+<span class="n">T4</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_14</span><span class="p">;</span> <span class="n">T4</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_24</span><span class="p">;</span> <span class="n">T4</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_34</span><span class="p">;</span> 
+<span class="n">T5</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_15</span><span class="p">;</span> <span class="n">T5</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_25</span><span class="p">;</span> <span class="n">T5</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_35</span><span class="p">;</span> 
+<span class="n">T6</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_16</span><span class="p">;</span> <span class="n">T6</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_26</span><span class="p">;</span> <span class="n">T6</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_36</span><span class="p">;</span> 
+<span class="n">T7</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_17</span><span class="p">;</span> <span class="n">T7</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_27</span><span class="p">;</span> <span class="n">T7</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_37</span><span class="p">;</span> 
+<span class="n">T8</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_18</span><span class="p">;</span> <span class="n">T8</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_28</span><span class="p">;</span> <span class="n">T8</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_38</span><span class="p">;</span> 
+<span class="n">T9</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_19</span><span class="p">;</span> <span class="n">T9</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_29</span><span class="p">;</span> <span class="n">T9</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_39</span><span class="p">;</span> 
+<span class="n">T10</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span><span class="o">=</span><span class="n">T_110</span><span class="p">;</span> <span class="n">T10</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span><span class="o">=</span><span class="n">T_210</span><span class="p">;</span> <span class="n">T10</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span><span class="o">=</span><span class="n">T_310</span><span class="p">;</span> 
+</pre></div>
 </div>
-                </footer>
-              
+</div>
+</section>
+<section id="step-5-assign-the-arrays-to-the-material">
+<h4>Step 5. Assign the arrays to the material<a class="headerlink" href="#step-5-assign-the-arrays-to-the-material" title="Link to this heading">¶</a></h4>
+<p>The final <code class="docutils literal notranslate"><span class="pre">setmaterial</span></code> calls write each array into its matching plugin property. The strings such as <code class="docutils literal notranslate"><span class="pre">d1</span> <span class="pre">(m/V)</span></code> and <code class="docutils literal notranslate"><span class="pre">T1</span> <span class="pre">(m/VV)</span></code> are the original registered property labels. They must match the fields exposed by the installed version.</p>
+<div class="literal-block-wrapper docutils container" id="original-code-8">
+<div class="code-block-caption"><span class="caption-text">Python · assign the material properties</span><a class="headerlink" href="#original-code-8" title="Link to this code">¶</a></div>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Your_Desired_Name"</span><span class="p">,</span> <span class="s2">"Chi1"</span><span class="p">,</span>   <span class="n">Chi1</span><span class="p">);</span>
+
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Your_Desired_Name"</span><span class="p">,</span> <span class="s2">"d1 (m/V)"</span><span class="p">,</span> <span class="n">d1</span><span class="p">);</span> 
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Your_Desired_Name"</span><span class="p">,</span> <span class="s2">"d2 (m/V)"</span><span class="p">,</span> <span class="n">d2</span><span class="p">);</span>
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Your_Desired_Name"</span><span class="p">,</span> <span class="s2">"d3 (m/V)"</span><span class="p">,</span> <span class="n">d3</span><span class="p">);</span>
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Your_Desired_Name"</span><span class="p">,</span> <span class="s2">"d4 (m/V)"</span><span class="p">,</span> <span class="n">d4</span><span class="p">);</span>
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Your_Desired_Name"</span><span class="p">,</span> <span class="s2">"d5 (m/V)"</span><span class="p">,</span> <span class="n">d5</span><span class="p">);</span>
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Your_Desired_Name"</span><span class="p">,</span> <span class="s2">"d6 (m/V)"</span><span class="p">,</span> <span class="n">d6</span><span class="p">);</span>
+
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Your_Desired_Name"</span><span class="p">,</span> <span class="s2">"T1 (m/VV)"</span><span class="p">,</span> <span class="n">T1</span><span class="p">);</span> 
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Your_Desired_Name"</span><span class="p">,</span> <span class="s2">"T2 (m/VV)"</span><span class="p">,</span> <span class="n">T2</span><span class="p">);</span>
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Your_Desired_Name"</span><span class="p">,</span> <span class="s2">"T3 (m/VV)"</span><span class="p">,</span> <span class="n">T3</span><span class="p">);</span>
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Your_Desired_Name"</span><span class="p">,</span> <span class="s2">"T4 (m/VV)"</span><span class="p">,</span> <span class="n">T4</span><span class="p">);</span>
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Your_Desired_Name"</span><span class="p">,</span> <span class="s2">"T5 (m/VV)"</span><span class="p">,</span> <span class="n">T5</span><span class="p">);</span>
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Your_Desired_Name"</span><span class="p">,</span> <span class="s2">"T6 (m/VV)"</span><span class="p">,</span> <span class="n">T6</span><span class="p">);</span>
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Your_Desired_Name"</span><span class="p">,</span> <span class="s2">"T7 (m/VV)"</span><span class="p">,</span> <span class="n">T7</span><span class="p">);</span>
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Your_Desired_Name"</span><span class="p">,</span> <span class="s2">"T8 (m/VV)"</span><span class="p">,</span> <span class="n">T8</span><span class="p">);</span>
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Your_Desired_Name"</span><span class="p">,</span> <span class="s2">"T9 (m/VV)"</span><span class="p">,</span> <span class="n">T9</span><span class="p">);</span>
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Your_Desired_Name"</span><span class="p">,</span><span class="s2">"T10 (m/VV)"</span><span class="p">,</span><span class="n">T10</span><span class="p">);</span>
+</pre></div>
+</div>
+</div>
+<p>Open the Material Database to verify the values under the new material name. Then assign that material to the intended structure in your FDTD simulation. Creating the database entry alone does not attach it to a geometry or run the simulation.</p>
+</section>
+<section id="complete-example-from-the-original-notebook">
+<span id="for-example"></span><h4>Complete example from the original notebook<a class="headerlink" href="#complete-example-from-the-original-notebook" title="Link to this heading">¶</a></h4>
+<p>The following block combines setup, material creation, tensor definitions, allocation and assignment. It records the original version-specific code for reference.</p>
+<p>The example selects <code class="docutils literal notranslate"><span class="pre">Chi_Three_Full_Tensorial_V_1_1_0</span></code> and renames the material <code class="docutils literal notranslate"><span class="pre">Chi_Three_Full_Tensorial</span></code>, but some of its subsequent property assignments refer to <code class="docutils literal notranslate"><span class="pre">Chi_Two_Chi_Three_Full_Tensorial</span></code>. These are distinct names. Also, a third-order-only plugin does not necessarily expose the second-order fields shown in the combined workflow. Before using this block in a new project, check the actual material name and supported property list. The code is retained exactly as it was published.</p>
+<div class="literal-block-wrapper docutils container" id="original-code-10">
+<div class="code-block-caption"><span class="caption-text">Python · original complete example</span><a class="headerlink" href="#original-code-10" title="Link to this code">¶</a></div>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># Example #</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">importlib.util</span>
+
+<span class="n">os</span><span class="o">.</span><span class="n">add_dll_directory</span><span class="p">(</span><span class="s2">"C:</span><span class="se">\\</span><span class="s2">Program Files</span><span class="se">\\</span><span class="s2">Lumerical</span><span class="se">\\</span><span class="s2">v202</span><span class="se">\\</span><span class="s2">api</span><span class="se">\\</span><span class="s2">python"</span><span class="p">)</span>
+<span class="n">spec</span> <span class="o">=</span> <span class="n">importlib</span><span class="o">.</span><span class="n">util</span><span class="o">.</span><span class="n">spec_from_file_location</span><span class="p">(</span><span class="s1">'lumapi'</span><span class="p">,</span> <span class="s1">'C:</span><span class="se">\\</span><span class="s1">Program Files</span><span class="se">\\</span><span class="s1">Lumerical</span><span class="se">\\</span><span class="s1">v202</span><span class="se">\\</span><span class="s1">api</span><span class="se">\\</span><span class="s1">python</span><span class="se">\\</span><span class="s1">lumapi.py'</span><span class="p">)</span>
+<span class="n">lumapi</span> <span class="o">=</span> <span class="n">importlib</span><span class="o">.</span><span class="n">util</span><span class="o">.</span><span class="n">module_from_spec</span><span class="p">(</span><span class="n">spec</span><span class="p">)</span>
+<span class="n">spec</span><span class="o">.</span><span class="n">loader</span><span class="o">.</span><span class="n">exec_module</span><span class="p">(</span><span class="n">lumapi</span><span class="p">)</span>
+<span class="n">fdtd</span> <span class="o">=</span> <span class="n">lumapi</span><span class="o">.</span><span class="n">FDTD</span><span class="p">()</span>
+
+<span class="n">MyMaterial</span> <span class="o">=</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">addmaterial</span><span class="p">(</span><span class="s2">"Chi_Three_Full_Tensorial_V_1_1_0"</span><span class="p">)</span>
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="n">MyMaterial</span><span class="p">,</span><span class="s2">"name"</span><span class="p">,</span><span class="s2">"Chi_Three_Full_Tensorial"</span><span class="p">)</span>
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Chi_Three_Full_Tensorial"</span><span class="p">,</span> <span class="s2">"Anisotropy"</span><span class="p">,</span> <span class="s2">"Diagonal"</span><span class="p">)</span>
+
+<span class="n">Chi_11</span> <span class="o">=</span> <span class="mi">3</span><span class="p">;</span> <span class="n">Chi_22</span> <span class="o">=</span> <span class="mi">3</span><span class="p">;</span> <span class="n">Chi_33</span> <span class="o">=</span> <span class="mi">3</span><span class="p">;</span>
+
+<span class="n">d_11</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">d_12</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">d_13</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">d_14</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">d_15</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">d_16</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
+<span class="n">d_21</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">d_22</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">d_23</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">d_24</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">d_25</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">d_26</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> 
+<span class="n">d_31</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">d_32</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">d_33</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">d_34</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">d_35</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">d_36</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
+
+<span class="n">T_11</span> <span class="o">=</span> <span class="mf">9e-16</span><span class="p">;</span> <span class="n">T_12</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_13</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_14</span> <span class="o">=</span> <span class="mf">9e-16</span><span class="p">;</span> <span class="n">T_15</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_16</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_17</span> <span class="o">=</span> <span class="mf">9e-16</span><span class="p">;</span> <span class="n">T_18</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_19</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_110</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
+<span class="n">T_21</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_22</span> <span class="o">=</span> <span class="mf">9e-16</span><span class="p">;</span> <span class="n">T_23</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_24</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_25</span> <span class="o">=</span> <span class="mf">9e-16</span><span class="p">;</span> <span class="n">T_26</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_27</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_28</span> <span class="o">=</span> <span class="mf">9e-16</span><span class="p">;</span> <span class="n">T_29</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_210</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> 
+<span class="n">T_31</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_32</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_33</span> <span class="o">=</span> <span class="mf">9e-16</span><span class="p">;</span> <span class="n">T_34</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_35</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_36</span> <span class="o">=</span> <span class="mf">9e-16</span><span class="p">;</span> <span class="n">T_37</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_38</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="n">T_39</span> <span class="o">=</span> <span class="mf">9e-16</span><span class="p">;</span> <span class="n">T_310</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
+
+<span class="n">Chi1</span> <span class="o">=</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">matrix</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">)</span>
+
+<span class="n">d1</span><span class="p">,</span> <span class="n">d2</span><span class="p">,</span> <span class="n">d3</span> <span class="o">=</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">matrix</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">),</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">matrix</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">),</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">matrix</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">)</span>
+<span class="n">d4</span><span class="p">,</span> <span class="n">d5</span><span class="p">,</span> <span class="n">d6</span> <span class="o">=</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">matrix</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">),</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">matrix</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">),</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">matrix</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">)</span> 
+
+<span class="n">T1</span><span class="p">,</span> <span class="n">T2</span><span class="p">,</span> <span class="n">T3</span><span class="p">,</span> <span class="n">T4</span><span class="p">,</span> <span class="n">T5</span>  <span class="o">=</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">matrix</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">),</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">matrix</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">),</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">matrix</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">),</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">matrix</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">),</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">matrix</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">)</span> 
+<span class="n">T6</span><span class="p">,</span> <span class="n">T7</span><span class="p">,</span> <span class="n">T8</span><span class="p">,</span> <span class="n">T9</span><span class="p">,</span> <span class="n">T10</span> <span class="o">=</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">matrix</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">),</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">matrix</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">),</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">matrix</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">),</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">matrix</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">),</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">matrix</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">)</span> 
+
+<span class="n">Chi1</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="n">Chi_11</span><span class="p">;</span> 
+<span class="n">Chi1</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">Chi_22</span><span class="p">;</span> 
+<span class="n">Chi1</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="n">Chi_33</span><span class="p">;</span> 
+
+<span class="n">d1</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_11</span><span class="p">;</span> <span class="n">d1</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_21</span><span class="p">;</span> <span class="n">d1</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_31</span><span class="p">;</span> 
+<span class="n">d2</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_12</span><span class="p">;</span> <span class="n">d2</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_22</span><span class="p">;</span> <span class="n">d2</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_32</span><span class="p">;</span> 
+<span class="n">d3</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_13</span><span class="p">;</span> <span class="n">d3</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_23</span><span class="p">;</span> <span class="n">d3</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_33</span><span class="p">;</span> 
+<span class="n">d4</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_14</span><span class="p">;</span> <span class="n">d4</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_24</span><span class="p">;</span> <span class="n">d4</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_34</span><span class="p">;</span> 
+<span class="n">d5</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_15</span><span class="p">;</span> <span class="n">d5</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_25</span><span class="p">;</span> <span class="n">d5</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_35</span><span class="p">;</span> 
+<span class="n">d6</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_16</span><span class="p">;</span> <span class="n">d6</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_26</span><span class="p">;</span> <span class="n">d6</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="n">d_36</span><span class="p">;</span> 
+
+<span class="n">T1</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_11</span><span class="p">;</span> <span class="n">T1</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_21</span><span class="p">;</span> <span class="n">T1</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_31</span><span class="p">;</span> 
+<span class="n">T2</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_12</span><span class="p">;</span> <span class="n">T2</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_22</span><span class="p">;</span> <span class="n">T2</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_32</span><span class="p">;</span> 
+<span class="n">T3</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_13</span><span class="p">;</span> <span class="n">T3</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_23</span><span class="p">;</span> <span class="n">T3</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_33</span><span class="p">;</span> 
+<span class="n">T4</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_14</span><span class="p">;</span> <span class="n">T4</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_24</span><span class="p">;</span> <span class="n">T4</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_34</span><span class="p">;</span> 
+<span class="n">T5</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_15</span><span class="p">;</span> <span class="n">T5</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_25</span><span class="p">;</span> <span class="n">T5</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_35</span><span class="p">;</span> 
+<span class="n">T6</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_16</span><span class="p">;</span> <span class="n">T6</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_26</span><span class="p">;</span> <span class="n">T6</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_36</span><span class="p">;</span> 
+<span class="n">T7</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_17</span><span class="p">;</span> <span class="n">T7</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_27</span><span class="p">;</span> <span class="n">T7</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_37</span><span class="p">;</span> 
+<span class="n">T8</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_18</span><span class="p">;</span> <span class="n">T8</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_28</span><span class="p">;</span> <span class="n">T8</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_38</span><span class="p">;</span> 
+<span class="n">T9</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_19</span><span class="p">;</span> <span class="n">T9</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_29</span><span class="p">;</span> <span class="n">T9</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="n">T_39</span><span class="p">;</span> 
+<span class="n">T10</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span><span class="o">=</span><span class="n">T_110</span><span class="p">;</span> <span class="n">T10</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span><span class="o">=</span><span class="n">T_210</span><span class="p">;</span> <span class="n">T10</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span><span class="o">=</span><span class="n">T_310</span><span class="p">;</span> 
+
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Chi_Two_Chi_Three_Full_Tensorial"</span><span class="p">,</span> <span class="s2">"Chi1"</span><span class="p">,</span>   <span class="n">Chi1</span><span class="p">);</span>
+
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Chi_Two_Chi_Three_Full_Tensorial"</span><span class="p">,</span> <span class="s2">"d1 (m/V)"</span><span class="p">,</span> <span class="n">d1</span><span class="p">);</span> 
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Chi_Two_Chi_Three_Full_Tensorial"</span><span class="p">,</span> <span class="s2">"d2 (m/V)"</span><span class="p">,</span> <span class="n">d2</span><span class="p">);</span>
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Chi_Two_Chi_Three_Full_Tensorial"</span><span class="p">,</span> <span class="s2">"d3 (m/V)"</span><span class="p">,</span> <span class="n">d3</span><span class="p">);</span>
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Chi_Two_Chi_Three_Full_Tensorial"</span><span class="p">,</span> <span class="s2">"d4 (m/V)"</span><span class="p">,</span> <span class="n">d4</span><span class="p">);</span>
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Chi_Two_Chi_Three_Full_Tensorial"</span><span class="p">,</span> <span class="s2">"d5 (m/V)"</span><span class="p">,</span> <span class="n">d5</span><span class="p">);</span>
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Chi_Two_Chi_Three_Full_Tensorial"</span><span class="p">,</span> <span class="s2">"d6 (m/V)"</span><span class="p">,</span> <span class="n">d6</span><span class="p">);</span>
+
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Chi_Three_Full_Tensorial"</span><span class="p">,</span> <span class="s2">"T1 (m/VV)"</span><span class="p">,</span> <span class="n">T1</span><span class="p">);</span> 
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Chi_Three_Full_Tensorial"</span><span class="p">,</span> <span class="s2">"T2 (m/VV)"</span><span class="p">,</span> <span class="n">T2</span><span class="p">);</span>
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Chi_Three_Full_Tensorial"</span><span class="p">,</span> <span class="s2">"T3 (m/VV)"</span><span class="p">,</span> <span class="n">T3</span><span class="p">);</span>
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Chi_Three_Full_Tensorial"</span><span class="p">,</span> <span class="s2">"T4 (m/VV)"</span><span class="p">,</span> <span class="n">T4</span><span class="p">);</span>
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Chi_Three_Full_Tensorial"</span><span class="p">,</span> <span class="s2">"T5 (m/VV)"</span><span class="p">,</span> <span class="n">T5</span><span class="p">);</span>
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Chi_Three_Full_Tensorial"</span><span class="p">,</span> <span class="s2">"T6 (m/VV)"</span><span class="p">,</span> <span class="n">T6</span><span class="p">);</span>
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Chi_Three_Full_Tensorial"</span><span class="p">,</span> <span class="s2">"T7 (m/VV)"</span><span class="p">,</span> <span class="n">T7</span><span class="p">);</span>
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Chi_Three_Full_Tensorial"</span><span class="p">,</span> <span class="s2">"T8 (m/VV)"</span><span class="p">,</span> <span class="n">T8</span><span class="p">);</span>
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Chi_Three_Full_Tensorial"</span><span class="p">,</span> <span class="s2">"T9 (m/VV)"</span><span class="p">,</span> <span class="n">T9</span><span class="p">);</span>
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Chi_Three_Full_Tensorial"</span><span class="p">,</span><span class="s2">"T10 (m/VV)"</span><span class="p">,</span><span class="n">T10</span><span class="p">);</span>
+</pre></div>
+</div>
+</div>
+</section>
+<section id="isotropic-third-order-example">
+<span id="special-case-isotropic-chi-3"></span><h4>Isotropic third-order example<a class="headerlink" href="#isotropic-third-order-example" title="Link to this heading">¶</a></h4>
+<p>The original scalar-plugin example defines <code class="docutils literal notranslate"><span class="pre">Chi_1</span></code> and <code class="docutils literal notranslate"><span class="pre">Chi_3</span></code> directly. It then writes the two values through the corresponding <code class="docutils literal notranslate"><span class="pre">Chi1</span></code> and <code class="docutils literal notranslate"><span class="pre">Chi3</span></code> properties. When setting an isotropic model in your installed Lumerical version, confirm the scalar parameter convention and anisotropy mode in the GUI because the older example uses its version-specific setting.</p>
+<div class="literal-block-wrapper docutils container" id="original-code-12">
+<div class="code-block-caption"><span class="caption-text">Python · isotropic third-order material</span><a class="headerlink" href="#original-code-12" title="Link to this code">¶</a></div>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># For Example #</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">importlib.util</span>
+
+<span class="n">os</span><span class="o">.</span><span class="n">add_dll_directory</span><span class="p">(</span><span class="s2">"C:</span><span class="se">\\</span><span class="s2">Program Files</span><span class="se">\\</span><span class="s2">Lumerical</span><span class="se">\\</span><span class="s2">v202</span><span class="se">\\</span><span class="s2">api</span><span class="se">\\</span><span class="s2">python"</span><span class="p">)</span>
+<span class="n">spec</span> <span class="o">=</span> <span class="n">importlib</span><span class="o">.</span><span class="n">util</span><span class="o">.</span><span class="n">spec_from_file_location</span><span class="p">(</span><span class="s1">'lumapi'</span><span class="p">,</span> <span class="s1">'C:</span><span class="se">\\</span><span class="s1">Program Files</span><span class="se">\\</span><span class="s1">Lumerical</span><span class="se">\\</span><span class="s1">v202</span><span class="se">\\</span><span class="s1">api</span><span class="se">\\</span><span class="s1">python</span><span class="se">\\</span><span class="s1">lumapi.py'</span><span class="p">)</span>
+<span class="n">lumapi</span> <span class="o">=</span> <span class="n">importlib</span><span class="o">.</span><span class="n">util</span><span class="o">.</span><span class="n">module_from_spec</span><span class="p">(</span><span class="n">spec</span><span class="p">)</span>
+<span class="n">spec</span><span class="o">.</span><span class="n">loader</span><span class="o">.</span><span class="n">exec_module</span><span class="p">(</span><span class="n">lumapi</span><span class="p">)</span>
+<span class="n">fdtd</span> <span class="o">=</span> <span class="n">lumapi</span><span class="o">.</span><span class="n">FDTD</span><span class="p">()</span>
+
+<span class="n">MyMaterial</span> <span class="o">=</span> <span class="n">fdtd</span><span class="o">.</span><span class="n">addmaterial</span><span class="p">(</span><span class="s2">"Chi_Three_Full_Tensorial_ISO_V_1_0_0"</span><span class="p">)</span>
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="n">MyMaterial</span><span class="p">,</span><span class="s2">"name"</span><span class="p">,</span><span class="s2">"Chi_Three_Full_Tensorial_ISO"</span><span class="p">)</span>
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Chi_Three_Full_Tensorial_ISO"</span><span class="p">,</span> <span class="s2">"Anisotropy"</span><span class="p">,</span> <span class="s2">"Diagonal"</span><span class="p">)</span>
+
+<span class="n">Chi_1</span> <span class="o">=</span> <span class="mi">2</span><span class="p">;</span>
+<span class="n">Chi_3</span> <span class="o">=</span> <span class="mf">9e-16</span><span class="p">;</span>
+
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Chi_Three_Full_Tensorial_ISO"</span><span class="p">,</span> <span class="s2">"Chi1"</span><span class="p">,</span> <span class="n">Chi_1</span><span class="p">);</span>
+<span class="n">fdtd</span><span class="o">.</span><span class="n">setmaterial</span><span class="p">(</span><span class="s2">"Chi_Three_Full_Tensorial_ISO"</span><span class="p">,</span> <span class="s2">"Chi3"</span><span class="p">,</span> <span class="n">Chi_3</span><span class="p">);</span> 
+</pre></div>
+</div>
+</div>
+</section>
+</section>
+<section id="plugin-versions">
+<span id="versions"></span><h3>Plugin versions<a class="headerlink" href="#plugin-versions" title="Link to this heading">¶</a></h3>
+<p>The following registered names are from the original documentation. Choose the one that matches the required physical response and verify the spelling in your own Material Database.</p>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Plugin name</p></th>
+<th class="head"><p>Nonlinear response</p></th>
+<th class="head"><p>Coefficient interface</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">Chi_Two_Three_Full_Tensorial_V_1_1_0</span></code></p></td>
+<td><p><span class="math notranslate nohighlight">\(\chi^{(2)}\)</span> and <span class="math notranslate nohighlight">\(\chi^{(3)}\)</span></p></td>
+<td><p>6 second-order and 10 third-order vectors</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">Chi_Three_Full_Tensorial_V_1_1_0</span></code></p></td>
+<td><p><span class="math notranslate nohighlight">\(\chi^{(3)}\)</span></p></td>
+<td><p>10 third-order vectors</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">Chi_Two_Full_Tensorial_V_1_0_0</span></code></p></td>
+<td><p><span class="math notranslate nohighlight">\(\chi^{(2)}\)</span></p></td>
+<td><p>6 second-order vectors</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">Chi_Three_Full_Tensorial_ISO_V_1_0_0</span></code></p></td>
+<td><p>Isotropic <span class="math notranslate nohighlight">\(\chi^{(3)}\)</span></p></td>
+<td><p>A scalar third-order coefficient</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="verify-the-material-definition">
+<span id="validation"></span><h3>Verify the material definition<a class="headerlink" href="#verify-the-material-definition" title="Link to this heading">¶</a></h3>
+<p>Before using a new tensor in a quantitative nonlinear microscopy simulation:</p>
+<ol class="arabic simple">
+<li><p>Check that the selected plugin exposes the expected fields, and confirm the three Cartesian components of each parameter in the Material Database.</p></li>
+<li><p>Check that the material is assigned to the required simulation object, including its orientation and the intended linear properties.</p></li>
+<li><p>Verify that the mesh ordering condition discussed in the paper is satisfied for your geometry. Consult the vendor’s <a class="reference external" href="https://optics.ansys.com/hc/en-us/articles/360034394734-Advanced-and-custom-optical-material-models-in-FDTD-and-MODE">advanced and custom optical material models</a> and the associated mesh-check example.</p></li>
+<li><p>Test a simple reference configuration using the CPU solver. With the nonlinear coefficients set to zero, the model should reduce to its specified linear response. For a nonzero nonlinear response, inspect the monitored spectrum near <span class="math notranslate nohighlight">\(2\omega\)</span> or <span class="math notranslate nohighlight">\(3\omega\)</span> as appropriate, and check convergence against smaller spatial and temporal discretization.</p></li>
+<li><p>Verify the polarization dependence against an appropriate analytical calculation or the reference geometries in the published work. The original paper tests isotropic and anisotropic material responses for axially layered samples.</p></li>
+</ol>
+</section>
+</section>
+<section id="references-and-source-files">
+<span id="references"></span><h2>References and source files<a class="headerlink" href="#references-and-source-files" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>M. R. Farhadinia and N. Olivier, <a class="reference external" href="https://doi.org/10.1364/OE.603121">Modeling coherent nonlinear microscopy of axially layered anisotropic materials using FDTD</a>, <em>Optics Express</em> <strong>34</strong>(20), 38325–38336 (2026). See the Methods and supplementary materials for the material-specific equations and numerical assumptions.</p></li>
+<li><p><a class="reference external" href="https://doi.org/10.6084/m9.figshare.33920149.v2">Supplementary document (material plugins and simulation parameters)</a> and <a class="reference external" href="https://doi.org/10.6084/m9.figshare.33833638.v1">Lumerical FDTD scripts</a>, Optica Publishing Group, Figshare (2026).</p></li>
+<li><p>Lumerical Inc., <a class="reference external" href="https://optics.ansys.com/hc/en-us/article_attachments/46344379114259">Material plugin — full tensorial frequency-independent chi2</a> (May 2018), including the cross-component field-update approach.</p></li>
+<li><p>Ansys Lumerical, <a class="reference external" href="https://optics.synopsys.com/hc/en-us/articles/360034915213-Flexible-Material-Plugin-Framework">Flexible Material Plugin Framework</a> and <a class="reference external" href="https://optics.ansys.com/hc/en-us/articles/360034394734-Advanced-and-custom-optical-material-models-in-FDTD-and-MODE">Advanced and custom optical material models</a>.</p></li>
+<li><p>Ansys Lumerical, <a class="reference external" href="https://optics.ansys.com/hc/en-us/articles/360034394694-Creating-anisotropic-optical-materials-in-FDTD-and-MODE">Creating anisotropic optical materials in FDTD and MODE</a> and <a class="reference external" href="https://optics.synopsys.com/hc/en-us/articles/360041873053-Session-Management-Python-API">Python API session management</a>.</p></li>
+</ul>
+<section id="original-documentation-sources">
+<h3>Original documentation sources<a class="headerlink" href="#original-documentation-sources" title="Link to this heading">¶</a></h3>
+<p>The original Jupyter Book sources remain available for comparison and reproducibility. The snippets above are included directly from the archived assignment notebook without executing or modifying its code.</p>
+<ul class="simple">
+<li><p><a href="_sources/description.ipynb" download>Material description notebook</a></p></li>
+<li><p><a href="_sources/assign-value.ipynb" download>Material assignment notebook</a></p></li>
+<li><p><a href="_sources/nonlinear.md" download>Nonlinear material equations (Markdown)</a></p></li>
+<li><p><a href="_sources/add-dll-file.md" download>Original installation instructions (Markdown)</a></p></li>
+<li><p><a class="reference external" href="https://github.com/FarhadiNia/Nonlinear-Anisotropic-Material-Plugin/tree/main/docs/_extra/_sources">All archived sources and project repository</a></p></li>
+</ul>
+<details class="archived-cell">
+<summary>Archived syntax-test cell from the source notebook</summary>
+<p>The assignment notebook also contains a standalone syntax-test cell, which recorded a Python <code class="docutils literal notranslate"><span class="pre">SyntaxError</span></code> in the old book. It is preserved here for completeness and does not belong to the material setup sequence.</p>
+<div class="literal-block-wrapper docutils container" id="original-code-3">
+<div class="code-block-caption"><span class="caption-text">Python · archived syntax-test cell</span><a class="headerlink" href="#original-code-3" title="Link to this code">¶</a></div>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="mi">1</span><span class="o">==</span><span class="err">!</span><span class="mi">1</span>
+</pre></div>
+</div>
+</div>
+</details>
+</section>
+</section>
+</section>
+
+        </article>
+      </div>
+      <footer>
+        
+        <div class="related-pages">
+          
+          
+        </div>
+        <div class="bottom-of-page">
+          <div class="left-details">
+            <div class="copyright">
+                Copyright &#169; 2026, Mohammad Reza Farhadinia
             </div>
-            
-            
-              
+            Made with 
+            <a href="https://github.com/pradyunsg/furo">Furo</a>
             
           </div>
-          <footer class="bd-footer-content">
+          <div class="right-details">
             
-<div class="bd-footer-content__inner container">
-  
-  <div class="footer-item">
-    
-<p class="component-author">
-By NOLab, LOB at École Polytechnique, Institut Polytechnique de Paris
-</p>
-
-  </div>
-  
-  <div class="footer-item">
-    
-
-  <p class="copyright">
-    
-      © Copyright 2025.
-      <br/>
-    
-  </p>
-
-  </div>
-  
-  <div class="footer-item">
-    
-  </div>
-  
-  <div class="footer-item">
-    
-  </div>
-  
-</div>
-          </footer>
+          </div>
+        </div>
         
-
-      </main>
+      </footer>
     </div>
+    <aside class="toc-drawer no-toc">
+      
+      
+      
+    </aside>
   </div>
-  
-  <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script src="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
-<script src="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
-
-  <footer class="bd-footer">
-  </footer>
-  </body>
+</div><script src="_static/documentation_options.js?v=7f41d439"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/scripts/furo.js?v=5fa4622c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=7ec1755e"></script>
+    <script>window.MathJax = {"svg": {"fontCache": "local"}, "options": {"skipHtmlTags": ["script", "noscript", "style", "textarea", "pre", "code"], "processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="_static/mathjax/tex-svg.js?v=50970ec6"></script>
+    <script src="_static/navigation.js?v=e15c7bfb"></script>
+    </body>
 </html>
