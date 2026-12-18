@@ -1,0 +1,29 @@
+{% set base = "" if pagename == "intro" else pathto("intro") %}
+<nav class="guide-navigation sidebar-tree" aria-label="Guide sections">
+  <ul>
+    <li><a href="{{ base }}#overview">Overview</a></li>
+    <li><a href="{{ base }}#description-of-the-material-plugin">Material plugin model</a></li>
+    <li><a href="{{ base }}#field-update">Field update</a></li>
+    <li><a href="{{ base }}#algorithm-lumerical-plugin-algorithm-for-calculateex-function">Algorithm</a></li>
+    <li><a href="{{ base }}#model-limitations">Model limitations</a></li>
+    <li><a href="{{ base }}#nonlinear-properties-of-material">Nonlinear properties</a></li>
+    <li><a href="{{ base }}#full-tensorial-chi-1">Linear susceptibility</a></li>
+    <li><a href="{{ base }}#full-tensorial-chi-2">Second-order susceptibility</a></li>
+    <li><a href="{{ base }}#full-tensorial-chi-3">Third-order susceptibility</a></li>
+    <li><a href="{{ base }}#different-materials">Material examples</a></li>
+    <li><a href="{{ base }}#install-plugin">Plugin installation</a></li>
+    <li><a href="{{ base }}#handy-method">Material database (GUI)</a></li>
+    <li><a href="{{ base }}#python-api">Python API</a></li>
+    <li><a href="{{ base }}#versions">Plugin versions</a></li>
+    <li><a href="{{ base }}#validation">Validation</a></li>
+    <li><a href="{{ base }}#references">References &amp; source files</a></li>
+  </ul>
+  <div class="guide-project-links">
+  <ul>
+    <li><a href="https://github.com/FarhadiNia/Nonlinear-Anisotropic-Material-Plugin">GitHub repository ↗</a></li>
+    <li><a href="https://farhadinia.github.io/">Author's website ↗</a></li>
+    <li><a href="https://nolab.github.io/Webpage/">NOLab research group ↗</a></li>
+    <li><a href="https://doi.org/10.1364/OE.603121">Research article ↗</a></li>
+  </ul>
+  </div>
+</nav>

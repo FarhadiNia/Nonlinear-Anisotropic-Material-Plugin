@@ -1,0 +1,5 @@
+# The archived Jupyter Book files and figures are original published artifacts.
+docs/_extra/_sources/** -text -diff
+docs/_extra/_images/** -text
+docs/_static/mathjax/** -text linguist-vendored=true
+docs/_static/mathjax/tex-svg.js -diff
