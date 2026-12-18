@@ -534,31 +534,10 @@ Before using a new tensor in a quantitative nonlinear microscopy simulation:
 5. Verify the polarization dependence against an appropriate analytical calculation or the reference geometries in the published work. The original paper tests isotropic and anisotropic material responses for axially layered samples.
 
 (references)=
-## References and source files
+## References
 
 - M. R. Farhadinia and N. Olivier, [Modeling coherent nonlinear microscopy of axially layered anisotropic materials using FDTD](https://doi.org/10.1364/OE.603121), *Optics Express* **34**(20), 38325–38336 (2026). See the Methods and supplementary materials for the material-specific equations and numerical assumptions.
 - [Supplementary document (material plugins and simulation parameters)](https://doi.org/10.6084/m9.figshare.33920149.v2) and [Lumerical FDTD scripts](https://doi.org/10.6084/m9.figshare.33833638.v1), Optica Publishing Group, Figshare (2026).
 - Lumerical Inc., [Material plugin — full tensorial frequency-independent chi2](https://optics.ansys.com/hc/en-us/article_attachments/46344379114259) (May 2018), including the cross-component field-update approach.
 - Ansys Lumerical, [Flexible Material Plugin Framework](https://optics.synopsys.com/hc/en-us/articles/360034915213-Flexible-Material-Plugin-Framework) and [Advanced and custom optical material models](https://optics.ansys.com/hc/en-us/articles/360034394734-Advanced-and-custom-optical-material-models-in-FDTD-and-MODE).
 - Ansys Lumerical, [Creating anisotropic optical materials in FDTD and MODE](https://optics.ansys.com/hc/en-us/articles/360034394694-Creating-anisotropic-optical-materials-in-FDTD-and-MODE) and [Python API session management](https://optics.synopsys.com/hc/en-us/articles/360041873053-Session-Management-Python-API).
-
-### Original documentation sources
-
-The original Jupyter Book sources remain available for comparison and reproducibility. The snippets above are included directly from the archived assignment notebook without executing or modifying its code.
-
-- <a href="_sources/description.ipynb" download>Material description notebook</a>
-- <a href="_sources/assign-value.ipynb" download>Material assignment notebook</a>
-- <a href="_sources/nonlinear.md" download>Nonlinear material equations (Markdown)</a>
-- <a href="_sources/add-dll-file.md" download>Original installation instructions (Markdown)</a>
-- [All archived sources and project repository](https://github.com/FarhadiNia/Nonlinear-Anisotropic-Material-Plugin/tree/main/docs/_extra/_sources)
-
-<details class="archived-cell">
-<summary>Archived syntax-test cell from the source notebook</summary>
-
-The assignment notebook also contains a standalone syntax-test cell, which recorded a Python `SyntaxError` in the old book. It is preserved here for completeness and does not belong to the material setup sequence.
-
-```{original-code} 3
-:caption: Python · archived syntax-test cell
-```
-
-</details>
